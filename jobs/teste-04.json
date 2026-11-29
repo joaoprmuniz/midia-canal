@@ -1,0 +1,5 @@
+{
+  "id": "teste-04",
+  "nota": "Teste técnico Jon Vlogs: metadados de clips e VODs da Kick (sem baixar vídeo).",
+  "json": ["https://kick.com/jonvlogs/clips", "https://kick.com/jonvlogs/videos"]
+}

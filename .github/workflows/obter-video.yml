@@ -9,7 +9,7 @@ concurrency: obter-video
 jobs:
   obter:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
       - name: Preparar
@@ -42,6 +42,41 @@ jobs:
             for url in $(jq -r '.formatos[]?' "$job"); do
               echo "--- formatos (sem baixar) $url" >> "$log"
               timeout 120 yt-dlp --skip-download --print "%(title).70s | %(duration)s | %(format)s" "$url" >> "$log" 2>&1 || echo "erro/timeout" >> "$log"
+            done
+            # 3) metadados completos (json, sem baixar)
+            for url in $(jq -r '.json[]?' "$job"); do
+              echo "--- json $url" >> "$log"
+              timeout 300 yt-dlp --flat-playlist --playlist-end 60 --skip-download -J "$url" > "$out/meta-$(echo "$url" | md5sum | cut -c1-8).json" 2>> "$log" || echo "erro/timeout" >> "$log"
+            done
+            # 4) audio de VOD HLS (menor qualidade) + transcricao
+            for row in $(jq -c '.audio_vod[]?' "$job"); do
+              url=$(echo "$row" | jq -r .url); nome=$(echo "$row" | jq -r .nome); ini=$(echo "$row" | jq -r '.ini // 0'); dur=$(echo "$row" | jq -r '.dur // 0')
+              t0=$(date +%s)
+              m3u=$(yt-dlp -f worst -g "$url" 2>> "$log" | head -1)
+              if [ "$dur" != "0" ]; then rng="-ss $ini -t $dur"; else rng=""; fi
+              ffmpeg -v error -y $rng -i "$m3u" -vn -ac 1 -ar 16000 -b:a 24k "$out/$nome-audio.mp3" >> "$log" 2>&1 && echo "OK audio $nome $(stat -c%s "$out/$nome-audio.mp3") bytes em $(( $(date +%s)-t0 ))s" >> "$log" || echo "FALHA audio $nome" >> "$log"
+              if [ "$(echo "$row" | jq -r '.transcrever // false')" = "true" ] && [ -f "$out/$nome-audio.mp3" ]; then
+                pip install -q faster-whisper >> "$log" 2>&1
+                t0=$(date +%s)
+                python3 - "$out/$nome-audio.mp3" "$out/$nome-transcricao.json" "$ini" >> "$log" 2>&1 <<'PY'
+import sys, json
+from faster_whisper import WhisperModel
+src, dst, off = sys.argv[1], sys.argv[2], float(sys.argv[3])
+m = WhisperModel('base', device='cpu', compute_type='int8', cpu_threads=4)
+segs, info = m.transcribe(src, language='pt', vad_filter=True, beam_size=1)
+out = [{'s': round(s.start + off, 2), 'e': round(s.end + off, 2), 't': s.text.strip()} for s in segs]
+json.dump(out, open(dst, 'w'), ensure_ascii=False)
+print('segmentos', len(out))
+PY
+                echo "transcricao $nome em $(( $(date +%s)-t0 ))s" >> "$log"
+              fi
+            done
+            # 5) trecho de VOD HLS (qualidade maxima)
+            for row in $(jq -c '.trecho_vod[]?' "$job"); do
+              url=$(echo "$row" | jq -r .url); nome=$(echo "$row" | jq -r .nome); ini=$(echo "$row" | jq -r .ini); dur=$(echo "$row" | jq -r .dur)
+              t0=$(date +%s)
+              m3u=$(yt-dlp -f best -g "$url" 2>> "$log" | head -1)
+              ffmpeg -v error -y -ss "$ini" -t "$dur" -i "$m3u" -c copy "$out/$nome.mp4" >> "$log" 2>&1 && echo "OK trecho $nome $(stat -c%s "$out/$nome.mp4") bytes em $(( $(date +%s)-t0 ))s" >> "$log" || echo "FALHA trecho $nome" >> "$log"
             done
             date -u +%FT%TZ > "$out/feito.txt"
           done
