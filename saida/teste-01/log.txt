@@ -1,0 +1,16 @@
+job teste-01 2026-11-29T14:20:45Z
+OK trecho nasa-menon-trecho 18679702 bytes em 2s
+OK audio nasa-menon-trecho 5065809 bytes em 10s
+--- sondar https://www.youtube.com/@JonVlogs/videos
+3jMlgR_darM | WE CAUGHT A GIANT SHARK IN THE US SEA! ‹ JonVlogs › | 2115
+lFtSX05JppM | DESERTHON: THE MOVIE (The craziest trip we've ever filmed) ‹ JonVlogs  | 6699
+0g0IYLKjqpQ | THIS IS MY OFF-ROAD TRUCK IN THE USA ‹ JonVlogs › | 2972
+--- sondar https://kick.com/jonvlogs/videos
+WARNING: [kick:videos] The extractor is attempting impersonation, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+01a218dd-96e8-75d1-b1b3-e17189ddac2e | IRL - CHEGAMOS EM BALNEÁRIO !cutpro !points !loja !discord | 37920
+01a213ca-9fc0-75cb-9c8e-a3ed6608094a | IRL - SUPER LIVE COM RENATO GARCIA !cutpro !points !loja !discord | 17634
+01a20a26-1670-727f-9673-f2ea270961e3 | IRL - INDO PARA LONDRINA !cutpro !points !loja !discord | 17382
+--- sondar https://www.youtube.com/@magazineluiza/videos
+7uLqlBIYfKg | Cadeira de Alimentação Maxi-Cosi 6 em 1 | 465
+0DSYHjZW3ns | Samsung Galaxy Watch9 Smartwatch 40mm Preto | 227
+XALD6DMCDhs | Samsung Galaxy Watch9 Smartwatch 40mm Creme | 227
