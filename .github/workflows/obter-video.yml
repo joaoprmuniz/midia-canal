@@ -67,7 +67,7 @@ jobs:
               url=$(echo "$row" | jq -r .url); nome=$(echo "$row" | jq -r .nome); ini=$(echo "$row" | jq -r .ini); dur=$(echo "$row" | jq -r .dur)
               t0=$(date +%s)
               m3u=$(yt-dlp -f best -g "$url" 2>> "$log" | head -1)
-              ffmpeg -v error -y -ss "$ini" -t "$dur" -i "$m3u" -c copy "$out/$nome.mp4" >> "$log" 2>&1 && echo "OK trecho $nome $(stat -c%s "$out/$nome.mp4") bytes em $(( $(date +%s)-t0 ))s" >> "$log" || echo "FALHA trecho $nome" >> "$log"
+              ffmpeg -v error -y -ss "$ini" -t "$dur" -i "$m3u" -vf fps=30 -c:v libx264 -preset veryfast -crf 22 -c:a aac -b:a 160k -movflags +faststart "$out/$nome.mp4" >> "$log" 2>&1 && echo "OK trecho $nome $(stat -c%s "$out/$nome.mp4") bytes em $(( $(date +%s)-t0 ))s" >> "$log" || echo "FALHA trecho $nome" >> "$log"
             done
             date -u +%FT%TZ > "$out/feito.txt"
           done
