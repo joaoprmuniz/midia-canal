@@ -1,0 +1,13 @@
+{
+  "id": "radar-01",
+  "nota": "Sondagem de fontes publicas (so metadados, nada baixado): Senado, Fed, NASA, archive.org.",
+  "formatos": [
+    "https://www.help.senate.gov/hearings/the-impact-of-ai-on-the-workforce",
+    "https://banking.senate.gov/hearings/ai-and-the-american-dream-promoting-innovation-affordability-and-american-dominance",
+    "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261028.htm",
+    "https://www.nasa.gov/blogs/artemis/2026/10/23/nasa-shares-artemis-acceleration-plans-for-moon-missions/",
+    "https://plus.nasa.gov/playlist/international-space-station/",
+    "https://archive.org/details/wayback-to-the-future-celebrating-the-open-web",
+    "https://svs.gsfc.nasa.gov/31375"
+  ]
+}
