@@ -1,0 +1,23 @@
+job radar-01 2026-11-29T18:49:05Z
+--- formatos (sem baixar) https://www.help.senate.gov/hearings/the-impact-of-ai-on-the-workforce
+The Impact of AI on the Workforce | NA | 712 - 1280x720
+--- formatos (sem baixar) https://banking.senate.gov/hearings/ai-and-the-american-dream-promoting-innovation-affordability-and-american-dominance
+AI and the American Dream: Promoting Innovation, Affordability, and Am | NA | 6271 - 1280x720+audio-English - audio only (English)
+--- formatos (sem baixar) https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261028.htm
+WARNING: [generic] Falling back on generic information extractor
+FOMC Press Conference October 28, 2026 | 2056.81 | hls-2337-1 - 1280x720+dash-4c176619-8c35-4afe-ae35-292fe0afa63e-1 - audio only (DASH audio)
+--- formatos (sem baixar) https://www.nasa.gov/blogs/artemis/2026/10/23/nasa-shares-artemis-acceleration-plans-for-moon-missions/
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] pAKqJxuxDgk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+erro/timeout
+--- formatos (sem baixar) https://plus.nasa.gov/playlist/international-space-station/
+WARNING: [generic] Falling back on generic information extractor
+ERROR: Unsupported URL: https://plus.nasa.gov/playlist/international-space-station/
+erro/timeout
+--- formatos (sem baixar) https://archive.org/details/wayback-to-the-future-celebrating-the-open-web
+Wayback To The Future: Celebrating The Open Web | 4626.86 | QuickTime
+--- formatos (sem baixar) https://svs.gsfc.nasa.gov/31375
+WARNING: [generic] Falling back on generic information extractor
+NASA Scientific Visualization Studio | ISS views Aurora from the Novem | NA | 3 - unknown

@@ -1,0 +1,4 @@
+job prod-01 2026-11-29T18:48:58Z
+OK trecho m-lideranca 39647423 bytes em 3s
+OK trecho d-core-stage 33672562 bytes em 2s
+OK trecho t-artemis2-precisao 30776875 bytes em 2s
