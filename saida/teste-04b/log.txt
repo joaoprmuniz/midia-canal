@@ -1,0 +1,5 @@
+job teste-04b 2026-11-29T14:30:50Z
+--- json https://kick.com/jonvlogs/clips
+WARNING: [kick:clips] The extractor is attempting impersonation, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+--- json https://kick.com/jonvlogs/videos
+WARNING: [kick:videos] The extractor is attempting impersonation, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
