@@ -1,0 +1,7 @@
+{
+  "id": "teste-05",
+  "nota": "Teste técnico Jon Vlogs (campeonato Cut.Pro): áudio de 25 min da live 'Super live com Renato Garcia' (trecho com mais clips de espectadores) + transcrição. Sem publicar.",
+  "audio_vod": [
+    {"nome": "jon-renato", "url": "https://kick.com/jonvlogs/videos/01a213ca-9fc0-75cb-9c8e-a3ed6608094a", "ini": 15300, "dur": 1500, "transcrever": true}
+  ]
+}
