@@ -1,0 +1,8 @@
+{
+  "id": "teste-06",
+  "nota": "Teste técnico Jon Vlogs: dois trechos candidatos (máx. qualidade) da live 'Super live com Renato Garcia'. Sem publicar.",
+  "trecho_vod": [
+    {"nome": "jon-i8", "url": "https://kick.com/jonvlogs/videos/01a213ca-9fc0-75cb-9c8e-a3ed6608094a", "ini": 16280, "dur": 170},
+    {"nome": "jon-porsche", "url": "https://kick.com/jonvlogs/videos/01a213ca-9fc0-75cb-9c8e-a3ed6608094a", "ini": 15300, "dur": 140}
+  ]
+}
