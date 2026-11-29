@@ -1,0 +1,6 @@
+{
+  "id": "teste-03",
+  "nota": "Teste técnico Jon Vlogs (campeonato Cut.Pro): só lista VODs da Kick e formatos, sem baixar.",
+  "sondar": ["https://kick.com/jonvlogs/videos"],
+  "formatos": []
+}

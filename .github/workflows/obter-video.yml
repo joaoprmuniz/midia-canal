@@ -37,7 +37,7 @@ jobs:
             # 2) sondagens (somente metadados, nada e baixado)
             for url in $(jq -r '.sondar[]?' "$job"); do
               echo "--- sondar $url" >> "$log"
-              timeout 120 yt-dlp --flat-playlist --playlist-end 3 --skip-download --print "%(id)s | %(title).70s | %(duration)s" "$url" >> "$log" 2>&1 || echo "erro/timeout" >> "$log"
+              timeout 120 yt-dlp --flat-playlist --playlist-end 20 --skip-download --print "%(id)s | %(title).70s | %(duration)s" "$url" >> "$log" 2>&1 || echo "erro/timeout" >> "$log"
             done
             for url in $(jq -r '.formatos[]?' "$job"); do
               echo "--- formatos (sem baixar) $url" >> "$log"
