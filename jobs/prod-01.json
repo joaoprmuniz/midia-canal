@@ -1,0 +1,24 @@
+{
+ "id": "prod-01",
+ "nota": "Producao real 1: 3 trechos da coletiva NASA Artemis Acceleration (23/10/2026), dominio publico. Margem de 3 s em cada ponta; corte fino na edicao.",
+ "direto": [
+  {
+   "nome": "m-lideranca",
+   "url": "http://images-assets.nasa.gov/video/KSC-20261023-VP-RTD01-001-ARTEMIS-ACCELERATION-CONFERENCE-PROGRAM-1080-M27955/KSC-20261023-VP-RTD01-001-ARTEMIS-ACCELERATION-CONFERENCE-PROGRAM-1080-M27955~large.mp4",
+   "ini": "448",
+   "fim": "505"
+  },
+  {
+   "nome": "d-core-stage",
+   "url": "http://images-assets.nasa.gov/video/KSC-20261023-VP-RTD01-001-ARTEMIS-ACCELERATION-CONFERENCE-PROGRAM-1080-M27955/KSC-20261023-VP-RTD01-001-ARTEMIS-ACCELERATION-CONFERENCE-PROGRAM-1080-M27955~large.mp4",
+   "ini": "143",
+   "fim": "192"
+  },
+  {
+   "nome": "t-artemis2-precisao",
+   "url": "http://images-assets.nasa.gov/video/KSC-20261023-VP-RTD01-001-ARTEMIS-ACCELERATION-CONFERENCE-PROGRAM-1080-M27955/KSC-20261023-VP-RTD01-001-ARTEMIS-ACCELERATION-CONFERENCE-PROGRAM-1080-M27955~large.mp4",
+   "ini": "1001",
+   "fim": "1046"
+  }
+ ]
+}
