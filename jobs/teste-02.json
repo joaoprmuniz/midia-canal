@@ -1,0 +1,5 @@
+{
+  "id": "teste-02",
+  "nota": "Teste técnico: só verifica se YouTube e Kick liberam os formatos do vídeo para o servidor do GitHub. Nada é baixado.",
+  "formatos": ["https://www.youtube.com/watch?v=3jMlgR_darM", "https://kick.com/jonvlogs/videos/01a20a26-1670-727f-9673-f2ea270961e3"]
+}
