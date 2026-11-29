@@ -1,0 +1,2416 @@
+=== SRT KSC-20261113-VP-FJM01-Space Starts Here A Conversation with NASA Administrator Jared Isaacman WON_M28460
+00:00:15   Hello, Knights.
+00:00:16   Yeah,
+00:00:22   So I have to say, it is great to be here at UCF.
+00:00:24   A university that has has already been said was established
+00:00:28   to help NASA meet the moment for the nation
+00:00:31   in the 1960s, to help put man on the moon and bring them back safely.
+00:00:35   And then today, continuing to contribute to that, to our extraordinary endeavors.
+00:00:40   So for those not familiar with Nancy Grace Roman, you're talking 100 times
+00:00:43   the field of view of Hubble, a thousand times the scan rate, and also incorporates
+00:00:47   a JPL coronagraph, everything that we have put in place, all the changes
+00:00:52   we have implemented, unleashing our workforce, concentrating our resources
+00:00:56   on the needle moving objectives has all been in the spirit
+00:01:00   and in service of the nation to return to the moon, to build that moon
+00:01:03   base, ensure American leadership
+00:01:05   in the ultimate high ground of space and really for the benefit of all mankind.
+00:01:09   So that's your NASA.
+00:01:10   I'd love to hear from you. Any questions you have.
+00:01:13   Yeah.
+00:01:13   So I brought the, you know, the face hugger xenomorph from
+00:01:18   the movie aliens
+00:01:19   on my my first mission, which was great because my kids were really little.
+00:01:24   So so when I brought it back, like they believed it for a while
+00:01:29   Mr. Isaacman, on behalf of UCF,
+00:01:32   our students, faculty and everyone joining us virtually.
+00:01:36   Thank you for sharing your journey, experiences as well as your vision
+00:01:39   for the NASA's future lunar missions Ladies and gentlemen,
+00:01:44   let's give one final round of applause for the NASA administrator, Mr.
+00:01:47   Jerad Isaacman.
+=== SRT KSC-20261023-VP-RTD01-001-ARTEMIS-ACCELERATION-CONFERENCE-PROGRAM-1080-M27955
+00:00:15   For over 250 years.
+00:00:17   America has led an inspired the world with our accomplishments.
+00:00:28   Our leadership in space
+00:00:30   by the pioneers of decades past.
+00:00:35   All happened
+00:00:35   because of the brave men and women that made the decision to take on
+00:00:40   being credible, the near impossible challenges
+00:00:43   and succeed.
+00:00:46   That is our mandate at NASA, and I assure you,
+00:00:50   we are not slowing down.
+00:01:01   Good afternoon, and welcome to NASA's Kennedy Space Center in Florida.
+00:01:04   I'm George Alderman, NASA's deputy press secretary.
+00:01:07   We're here today to share a series of updates on NASA's
+00:01:10   ongoing work to accelerate the Artemis program,
+00:01:12   including the progress you're making towards next year's Artemis
+00:01:15   three mission and the Artemis
+00:01:17   and the Artemis four mission
+00:01:18   that will return American astronauts to the moon in 2028.
+00:01:22   Today, you'll hear from NASA Administrator Jared Isaacman,
+00:01:25   NASA associate administrator and chief engineer Amit Kshatriya,
+00:01:28   and Artemis program manager Jeremy Parsons.
+00:01:31   Following these presentations, we'll have the opportunity to answer
+00:01:34   questions from the media in the room and over the phone.
+00:01:38   But before we hear from our presenters, we're first going to bring you live
+00:01:41   to the Vehicle Assembly Building just across the road from us here at KSC,
+00:01:45   to hear and see our progress on assembling the Space
+00:01:48   Launch System rocket for next year's Artemis three mission.
+00:01:51   Over to you, Megan.
+00:01:54   Thank you.
+00:01:55   George.
+00:01:55   And yes, welcome into a very busy VAB here where crews
+00:01:58   are actively working on the course you see right behind me.
+00:02:02   Of course, the core stage, the backbone of NASA's SLS rocket.
+00:02:06   This one in particular will fly NASA's Artemis three crew.
+00:02:10   Really?
+00:02:10   Just stop to think about what I just said for a moment there, just six months ago,
+00:02:15   we launched Victor Reed,
+00:02:16   Jeremy and Christina around the moon with Artemis two.
+00:02:19   And now here we are
+00:02:20   a short time later, about to assemble the rocket that will fly the next crew.
+00:02:25   Really impressive stuff.
+00:02:26   Now let's keep walking here. The core stage.
+00:02:28   Let's take a closer look about the length of a 20 story building.
+00:02:32   Nearly 28ft in diameter, it stores more than 733,000
+00:02:38   gallons of super cold liquid hydrogen and liquid oxygen, and all the systems
+00:02:43   to feed those propellants into the four Rs 25 engines you see there.
+00:02:47   It's currently horizontal in the transfer aisle because teams are currently
+00:02:51   in the process of moving it around in the valley.
+00:02:54   Just yesterday it was vertical in high Bay two.
+00:02:57   We actually snapped some pictures as teams skillfully pulled it up
+00:03:02   and out of the high bay and then lowered it into the transfer
+00:03:05   aisle and laid it on its side.
+00:03:09   And now what you're seeing are teams currently weighing it.
+00:03:12   Engineers need to know how much it weighs to be able to calculate a flight design.
+00:03:18   Next week teams will get it vertical again, this time in high Bay for
+00:03:22   to connect it with these two solid rocket boosters.
+00:03:26   Both boosters were fully assembled earlier this month, and once integrated,
+00:03:31   teams will do final checks before rolling everything out to launchpad 39.
+00:03:35   Be to practice fueling the rocket again, a really huge milestone for teams
+00:03:40   supporting all of this work.
+00:03:42   It speaks to their commitment to the schedule and all of our goals
+00:03:45   as an agency.
+00:03:47   Artemis three, set to launch next year, will send for astronauts
+00:03:50   to low Earth orbit to practice
+00:03:51   docking their Orion spacecraft with two commercial test landers
+00:03:55   that could ultimately land people on the moon with Artemis form.
+00:04:00   To talk more about all of our ambitious goals, let's
+00:04:02   send it back across the street with Administrator Isaac.
+00:04:04   Them.
+00:04:06   Well, that is great.
+00:04:07   Thank you so much for my remarks.
+00:04:10   I mean, how impressive is that?
+00:04:11   I'm just so proud of the entire NASA workforce, Jeremy.
+00:04:14   Especially your team.
+00:04:15   I mean,
+00:04:15   we're talking a handful of months ago that Artemis two just launched and came back
+00:04:19   and look at all the amazing progress you see on the vehicle for the next mission.
+00:04:22   So with that good afternoon.
+00:04:27   It is my great pleasure to welcome you all back
+00:04:30   to Kennedy Space Center for an update on the Artemis program.
+00:04:34   Again, I want to express my appreciation, my thank yous, to the workforce here
+00:04:38   at Kennedy and across NASA, our industry and our international partners
+00:04:42   who are making everything we are about to discuss today possible.
+00:04:46   Now, let us go back in time.
+00:04:48   Bear with me all for a little bit.
+00:04:50   Some 58 years ago, it's
+00:04:53   October 1968, and just hours ago, the Apollo seven astronauts
+00:04:58   splashed down from the first crewed mission of the Apollo program.
+00:05:03   Now the Saturn five for Apollo eight.
+00:05:05   It's already assembled.
+00:05:06   It's out at Launch Complex 39 A, and in less than two months,
+00:05:10   that mission is going to fly, sending Frank Borman, Jim Lovell and Bill Anders
+00:05:14   into lunar orbit in the Vehicle Assembly Building.
+00:05:17   The Saturn five for Apollo nine is already waiting.
+00:05:21   The lunar module, the Lem for Apollo ten.
+00:05:24   It's already been delivered.
+00:05:26   And in the midst of all of that
+00:05:27   mission activity I'm describing, nine months from now,
+00:05:31   the Eagle is going to land,
+00:05:32   and Neil Armstrong and Buzz Aldrin will walk on the moon.
+00:05:36   Now, of course it is.
+00:05:37   It is no secret that NASA is playing our part in a rivalry
+00:05:40   between two superpowers.
+00:05:42   It was a different time
+00:05:43   with extraordinary national resources committed to that objective.
+00:05:47   But we also knew so very little, with so little technology
+00:05:51   to aid in our efforts and no experience operating at all beyond low Earth orbit.
+00:05:56   And yet, in that remarkably short span of time, the ambitions of generations
+00:06:00   once confined to the pages of science fiction became humanity's
+00:06:05   greatest achievement.
+00:06:06   And for the first time in billions of years, life
+00:06:09   born on Earth would set foot on another world.
+00:06:13   And here we are today, very much in a new space race.
+00:06:17   And despite decades of accumulated knowledge and extraordinary advancements
+00:06:20   in technology, this race will be much closer than it ever needed to be.
+00:06:26   And why is that?
+00:06:27   I mean, China achieved its John Glenn moment,
+00:06:29   its first solo orbital human spaceflight just 23 years ago.
+00:06:33   Now, at that point,
+00:06:34   not only had NASA won the first space race,
+00:06:36   we put our astronauts on the moon six times, and at that point, we had flown
+00:06:40   113 space shuttle missions before China had put their first astronaut in space.
+00:06:45   And from there, in 2003, a Chinese space program, once in its infancy,
+00:06:50   has since deployed hundreds of communications satellite Earth
+00:06:53   observation satellites, military satellites.
+00:06:56   They've developed autonomous lunar landers and rovers.
+00:06:58   They've returned samples from the far side of the moon, and they're preparing
+00:07:02   alongside Russia to build a moon base of their own.
+00:07:05   Now, China will soon have reusable rockets.
+00:07:08   They have spacecraft and landers and an infrastructure for a credible two
+00:07:12   launch architecture
+00:07:13   to put their astronauts on the lunar surface in the next three years.
+00:07:16   Now, this is a story as much about their discipline, focus and urgency.
+00:07:21   It is about the weight of institutional inertia and misplaced priorities
+00:07:25   and decades of decisions some imposed upon us and others of our own
+00:07:28   making, that have held America's space program back.
+00:07:31   And that brings us to the moment we find ourselves in today.
+00:07:34   Because the appetite, the appetite for tolerating and defending
+00:07:37   the status quo has reached its conclusion.
+00:07:40   No longer will we create programs that are too big to fail
+00:07:43   and too costly to succeed, in the hopes of trying to make everyone happy.
+00:07:47   We will not compromise our architecture, performance or capabilities
+00:07:51   to accommodate the the lobby of suppliers or to preserve technologies.
+00:07:55   Time has passed.
+00:07:57   We will not allow layers of process and bureaucratic inertia
+00:08:00   and endless deliberation take precedence over engineering progress
+00:08:03   and getting hardware built and flown.
+00:08:06   We will not outsource our expertise anymore,
+00:08:09   and we will not delude ourselves into believing that more time, more money
+00:08:12   and flying less will somehow make our work safer or more achievable.
+00:08:17   We are here for the mission and to deliver the outcomes the world
+00:08:21   expects of the most accomplished space agency in history.
+00:08:25   And what I am describing this is this is not some long overdue disruption.
+00:08:29   It's not entrepreneurial thinking or tech industry
+00:08:32   pixie dust or or some new management philosophy.
+00:08:36   It's about our own history.
+00:08:38   It's a playbook this agency knows really well.
+00:08:41   The same playbook
+00:08:42   that went from Apollo seven splashdown to Apollo 11 in just nine months.
+00:08:47   And as extraordinary as those achievements were,
+00:08:50   they should not represent the upper limits of what NASA is capable of,
+00:08:54   but the standard that we should continuously aspire to exceed,
+00:08:59   which is why we are bringing that intensity, that discipline,
+00:09:02   that engineering ownership back to NASA, because great nations do not remain great
+00:09:06   by being caretakers of history, but by continuously making history.
+00:09:12   So soon, you're going to hear from NASA's associate administrator and chief
+00:09:16   engineer, amateur and leader of the Artemis program, Jeremy Parsons.
+00:09:20   And they're going to tell you what we have gotten right.
+00:09:22   They're going to tell you what we've gotten wrong
+00:09:24   and the extremely hard work ahead
+00:09:26   on America's return to the moon, because confronting our shortcomings
+00:09:29   and doing something about them is how confidence is earned.
+00:09:33   It's how cultures are changed,
+00:09:35   and it's how the might of a great space agency is once again unleashed.
+00:09:39   Ahmed and Jeremy will talk to you about the Artemis
+00:09:41   three hardware being assembled right here at Kennedy Space Center.
+00:09:44   What's on track?
+00:09:45   The absolutely outstanding performance of the workforce
+00:09:49   that has cut the assembly and integration schedule in half, and the work ahead
+00:09:53   toward a year end tanking test and a summer 2027 Artemis three launch.
+00:09:57   And when Artemis three does fly next year, we will have exercised
+00:10:01   those big rocket muscles that we will have strengthened and the process
+00:10:05   bring together the three three of the world's most powerful rockets
+00:10:09   alongside the Orion spacecraft and the two human landing systems in development
+00:10:13   to test the interoperability and capabilities we're going to need
+00:10:16   before the next mission.
+00:10:18   They will talk to you about Artemis four and the optionality we are preserving
+00:10:22   to give both of our lunar landing partners the greatest opportunity for readiness
+00:10:26   in advance of astronauts landing on the moon in 2028.
+00:10:29   And we have no intention of surrendering a viable path to the surface
+00:10:33   before the data and schedule compels us to do so.
+00:10:36   You will learn how the moon based missions, especially Blue Origin's
+00:10:39   New Glenn rocket and Mach one landers, share important commonality
+00:10:44   with the transfer stages and crewed landers that will follow.
+00:10:47   These missions will do for more than lay the first kind
+00:10:51   of figurative brick of of America's moon base.
+00:10:54   Every mission is going to provide invaluable engineering data,
+00:10:57   reduce risk, and build confidence in the crude landings ahead.
+00:11:02   And when American astronauts do
+00:11:03   take their first steps on the lunar surface in 2028, a rover
+00:11:07   and the first elements of an enduring human presence on the moon
+00:11:10   will already be waiting for them.
+00:11:12   So, like the space race of the 1960s, we are hardly in a position to set it
+00:11:17   and forget it with respect to our planning.
+00:11:19   We will never stop listening to data and adapt as circumstances require,
+00:11:23   just as we did during Apollo
+00:11:25   and or just as we did during Gemini, and just as we did during Apollo.
+00:11:28   Now that means simplifying and dramatically reducing
+00:11:31   the mass of our lunar spacesuits
+00:11:33   means improving our upper stage performance to get Orion closer
+00:11:36   to the moon and modifying Orion to accommodate different lander requirements.
+00:11:40   Now, in this incredibly demanding
+00:11:42   and dangerous business of putting astronauts on the moon, NASA
+00:11:45   must own the near-impossible rather than shifting the burden to our partners.
+00:11:50   That is how we get.
+00:11:51   We give Artemis for the greatest possible chance of safely
+00:11:54   and successfully returning Americans to the lunar surface in 2028.
+00:11:59   And to be really clear, there are serious engineering challenges ahead.
+00:12:03   Getting Orion to low lunar orbit means solving propulsion and spacecraft
+00:12:06   integration problems that were left unaddressed for far too long.
+00:12:10   Advancing two very different landing systems requires
+00:12:13   demonstrating capabilities ranging from complex launch campaigns,
+00:12:16   large scale cryogenic prop transfer to the to the aggregation of stages in orbit.
+00:12:22   These are not trivial matters to solve, and no amount of
+00:12:25   of my enthusiasm or schedule pressure changes the laws of physics.
+00:12:29   What we are undertaking is ambitious.
+00:12:31   It's extraordinarily difficult, and years of decisions,
+00:12:34   both within and beyond the walls of this agency,
+00:12:36   have cost us time and resources that we never had to spare.
+00:12:40   But the agency we are reinvigorating and the extraordinary vehicles
+00:12:44   our industry partners are building are worth every bit of that effort.
+00:12:48   This will not be a repeat of the flags input from footprints.
+00:12:51   These vehicles are being designed to dramatically reduce
+00:12:54   the cost of delivering mass to orbit and to the moon to support longer surface
+00:12:58   operations, enable more frequent astronaut missions, and transform what will begin
+00:13:03   as a small scientific outpost into something that May 1st day resemble
+00:13:07   a city on the lunar surface.
+00:13:09   This mountain of effort is our opportunity to potentially spark
+00:13:13   a lunar economy, to unleash scientific discovery, to learn to live and work
+00:13:17   beyond our home planet, and mature the technologies we will need for the day.
+00:13:21   When NASA astronauts embark on humanity's next giant leap to Mars.
+00:13:26   Now, we will never compromise on testing and qualifying the hardware
+00:13:29   that our astronauts and frankly, America's space program depends upon.
+00:13:34   And we will never launch until we are ready.
+00:13:36   But we will not accept that great achievements simply require
+00:13:39   more time and more money.
+00:13:40   Nor will NASA sit idly by and watch one of the most
+00:13:43   consequential moments of this new century past our overseas competitors.
+00:13:48   We are rebuilding the workforce and core competencies that eroded over decades.
+00:13:52   We are restoring our ability to design, build, test and fly hardware.
+00:13:56   Our missions and industry partners depend upon.
+00:13:58   We are deploying talent from across NASA centers
+00:14:01   and throughout the supply chain to attack the critical path.
+00:14:04   Every vendor and partner should understand that when a schedule is broken,
+00:14:08   NASA personnel will be knocking on the door
+00:14:11   and not to observe, not to write a paper or convene
+00:14:14   a committee, but to roll up their sleeves and solve problems.
+00:14:18   This is what extreme ownership looks like, and the capabilities we are rebuilding
+00:14:22   today will serve America.
+00:14:23   Long after the first astronaut, Artemis astronauts returned from the moon.
+00:14:28   This is a very energized NASA, and the updates
+00:14:31   you here today are only a small part of that story.
+00:14:34   I am beyond proud of how the team has responded
+00:14:37   since our ignition event earlier this year.
+00:14:39   And you can see it here at Kennedy and in the Vehicle Assembly Building,
+00:14:42   in our machine shops that are running around the clock,
+00:14:45   across our centers and throughout our industry partners,
+00:14:48   because there is, of course, much, much to do.
+00:14:51   And that brings us to where all of this began,
+00:14:54   when the men and women of this agency were in the home stretch
+00:14:57   of a great race, with extraordinary challenges still ahead.
+00:15:00   We find ourselves at a similar moment
+00:15:03   under very different circumstances, with perhaps even more at stake.
+00:15:07   And just as the Apollo generation rose to the occasion, so too
+00:15:11   will the young engineers that are working late at night right now
+00:15:14   on Orion, the welders that are helping to modify Centaur and the mobile launcher,
+00:15:18   the technicians that are in the machine shops, the flight controllers
+00:15:21   preparing for Artemis three, and the intern getting that first glimpse
+00:15:25   of what it means to be part of NASA, the work they do from here,
+00:15:29   the obstacles they overcome, the culture they create, and the agency
+00:15:33   they reinvigorate will make possible the dreams of tomorrow.
+00:15:37   And my hope is when the history books look back on this time,
+00:15:40   the politics over which Rocket and landers carried us to the moon, how long it took
+00:15:45   and at what cost will be a footnote compared to all that followed,
+00:15:50   that when the time came, the Artemis generation chose to go.
+00:15:53   And we went. And thank you.
+00:15:55   And I'll turn it over to you, associate administrator and chief engineer Ahmed.
+00:16:01   Thank you sir.
+00:16:03   You guys can hear me. Okay.
+00:16:05   Okay, so it's hard to follow, but I'm here.
+00:16:08   Kind of.
+00:16:09   Jeremy, fortunately, is going to take most of this, but,
+00:16:12   I just one thing I wanted to do here is connect the vision.
+00:16:14   You just heard the inspiration, the fire that Jared just gave us,
+00:16:19   and kind of serve as a bridge between that and the technical progress
+00:16:22   that Jeremy's going to talk about.
+00:16:24   But, you know, before I do that, I want to make sure that we,
+00:16:27   really recognize the NASA and all of our partners
+00:16:30   that have gotten gotten us up to this point in particular.
+00:16:33   You know, we stand on their shoulders
+00:16:35   and what, what what our plan is to is to unleash them.
+00:16:39   I want to talk a little bit about Artemis two.
+00:16:42   You know, I imagine
+00:16:44   most folks are reasonably satisfied with the result of Artemis two.
+00:16:48   We just a couple of statistics.
+00:16:50   I just got just for. For fun.
+00:16:53   For the rocket itself.
+00:16:54   Again.
+00:16:54   Magnificent piece of engineering for an for a for a experimental vehicle.
+00:16:58   Orbital insertion, 99.987.
+00:17:01   Accurate at 27,227.75ft per second.
+00:17:06   So we missed it by 3.65ft.
+00:17:09   And then apogee orbital
+00:17:11   insertion was at 99.983% accuracy.
+00:17:14   Preflight prediction was 1200 nautical miles.
+00:17:17   Actual was 1200 .21.
+00:17:21   And of course, Orion.
+00:17:22   I think we've seen you guys recently
+00:17:23   released the results of the analysis of the Orion heat shield
+00:17:27   and how the mitigations for the for the lofted reentry performed.
+00:17:30   Again, you know, the team that flew that mission, everyone around the world
+00:17:33   was was magnificent.
+00:17:35   But again, as Derrida said over and over again, that's just the beginning.
+00:17:38   So I want to talk about how we're doing that.
+00:17:41   You know, it's we we say having these ideas is amazing, but
+00:17:44   but the implementation is, I think, what, what we all really focus on every
+00:17:47   day in the execution.
+00:17:50   But really, you know,
+00:17:51   and Jeremy's going to talk to the details of what's going on with the machines.
+00:17:53   He's got it, got it down pat.
+00:17:55   But I think it's important that we talk about the strategic arc
+00:17:59   that was concurrent while, you know, in 2026
+00:18:03   that's been going on inside of the agency, which is going to enable us
+00:18:06   to achieve these things.
+00:18:07   So the four major things I think, that are important to discuss,
+00:18:10   and they've been published separately,
+00:18:11   but it's important when you see them together.
+00:18:13   You know, Jared mentioned before, extreme ownership is is our mantra.
+00:18:17   And you know, when when he came in, I think we established
+00:18:20   that very clearly with the workforce, with, with the
+00:18:22   we have to own our mistakes as well as our failures.
+00:18:25   And when we talked about Starliner, that
+00:18:26   that was really, to me, the reason why we did that.
+00:18:28   We have we have to we had to set that tone for our workforce,
+00:18:31   that our expectation is that you guys are amazing.
+00:18:33   But at the same time, we have to own these results.
+00:18:34   They belong to us.
+00:18:36   The second part of that arc was, you know, this workforce
+00:18:40   we have we have transformed the way we think about the NASA workforce.
+00:18:43   We have brought more folks, and we have reestablished where our competencies are.
+00:18:47   We have defined what we believe.
+00:18:48   It means that to working for NASA and what those skills need to be,
+00:18:51   we want to make we made it awesome to want to work for NASA again.
+00:18:55   That was the second part.
+00:18:57   And then, you know, it was about choices.
+00:18:59   You know, as Jared's mentioned, for, for years we have been asked to do
+00:19:02   more than we can and we have to centralize.
+00:19:05   And we have
+00:19:06   we had to focus
+00:19:07   and we had to pick the things that not only were achievable, but also
+00:19:10   it helped us advance and establish NASA in the position where it is
+00:19:14   in the in the in the spectrum of where the entire space industry needs to be,
+00:19:17   which is in the front, doing the hardest things, always pushing on,
+00:19:21   always pushing the envelope.
+00:19:22   And that's that's what ignition was.
+00:19:24   That's really what ignition is.
+00:19:25   We made choices.
+00:19:27   And then after that, we organize ourselves around those choices
+00:19:31   and how we're going to execute those missions.
+00:19:33   And in between that two, we flew four people around the moon.
+00:19:37   So we're here to talk about Artemis specifically.
+00:19:40   But again, my mandate also to think about the entire workforce.
+00:19:42   And I think it goes without saying,
+00:19:43   you know, this incredible workforce that did the Apollo missions also hit 174
+00:19:47   year planetary window, did power descend on Mars, flew Great Observatories,
+00:19:51   did all those things at the same time we were doing those things.
+00:19:53   So this excellence, these competencies that we're trying to reinvigorate
+00:19:56   are we want to reinvigorate them across the board.
+00:19:59   But again, we stand on their shoulders.
+00:20:01   But for Artemis in particular, I think it's important.
+00:20:03   Again, take a little bit of a step back
+00:20:05   because there's been a lot of discussions, Jared said about, you know, is this a
+00:20:07   are these new ideas that we've been talking about?
+00:20:09   It's a new environment. It's a new alignment.
+00:20:11   It's a new, new sense of energy.
+00:20:12   But the ideas are ones that we we have contemplated.
+00:20:16   But now again, we're able to unleash them.
+00:20:18   So, you know, those of you
+00:20:19   here in the room, I know a lot of you guys are veterans of the program.
+00:20:23   You understand kind of how how we got here, you know,
+00:20:25   when a lot of the machines that we're showing you today were first envisioned,
+00:20:28   they were there were envisioned mostly to maintain capabilities, right?
+00:20:32   Capabilities that were were going away
+00:20:34   that were potentially needed for the supply chain, etc..
+00:20:36   That was the point.
+00:20:38   You know,
+00:20:39   we designed these, these things to maintain those capabilities.
+00:20:42   But at the same time, there was not a mission focus
+00:20:44   for those for those machines.
+00:20:45   We got one
+00:20:47   in the first administration of president,
+00:20:50   and he gave us the mandate to go, go back to the moon to do Artemis.
+00:20:53   And that that mandate has continued to today.
+00:20:56   But, you know, really the capability focus, the way we were organized
+00:21:00   that's still endured, I would say, all the way
+00:21:01   through the first test flight of Artemis.
+00:21:03   You know, we were we were doing everything we can to get this vehicle together.
+00:21:06   And then we flew that mission.
+00:21:08   We learned a ton.
+00:21:09   But what we also really learned was that, you know, a couple of things
+00:21:12   we need to organize ourselves better as a program.
+00:21:15   We need to align ourselves around, you know,
+00:21:17   what the what these missions need to look like going forward.
+00:21:20   And then we also revealed some of the limitations
+00:21:21   of the capabilities that that we had fielded.
+00:21:24   So the agency organized itself as a program.
+00:21:27   I was asked to to serve as the first manager, that program.
+00:21:30   And very quickly I test the team.
+00:21:32   This is in 2023 that we had to realign where we were a realign
+00:21:38   the capabilities of where we were
+00:21:39   and really think very hard about the architecture,
+00:21:41   how it was, how it was, how brittle it was or not brittle,
+00:21:44   how the how our contracts were, were aligned in terms of
+00:21:47   how we were incentivizing these machines have been acquired
+00:21:51   over a 20 year period and, you know, many different tranches.
+00:21:55   And then how to address our production risk across, across the entire enterprise.
+00:21:58   We're at, at best case, 50% of where we need to be
+00:22:01   in terms of their ability to crank this hardware out.
+00:22:03   And so we start we had a bunch of sessions with all of industry
+00:22:07   starting in the summer of 2023, where we contemplated all of these things
+00:22:10   and the limitations of the data we got from Artemis,
+00:22:12   one of the performance
+00:22:14   of a lot of the different elements and how they were doing,
+00:22:16   were they going to converge together to meet together for a mission?
+00:22:19   And in those cases, we did.
+00:22:21   We have the right reliability.
+00:22:22   Did we have the right rate in order to achieve these goals?
+00:22:25   And I got to tell you, you know,
+00:22:26   we had been talking about this and and iterating on these, on these ideas
+00:22:31   for, for about 18 months until we got deep into Artemis two preparation.
+00:22:36   And so at that point, you know, we had we had had we had thought
+00:22:38   about different orbits for rendezvous, we had thought about alternate stages.
+00:22:41   We had thought about ways to configure using the assets we had in order to, to
+00:22:46   maybe perform missions in Leo or in or in different orbits
+00:22:49   in order to really achieve these objectives.
+00:22:52   What we did and the philosophy we took
+00:22:54   is the same philosophy that Jared just mentioned, which is
+00:22:57   we took the Apollo approach instead of thinking about these
+00:22:59   these missions as just all up missions, we thought about them
+00:23:02   as a series of integrated test objectives, and then we spread them out over the
+00:23:06   the activities.
+00:23:06   We were trying to do, both ground tests and in-flight tests,
+00:23:08   and the all up test that we called the Artemis missions
+00:23:11   and try to figure out how we're going to incrementally get to the right spot
+00:23:14   so we could do a landing so that each mission
+00:23:16   was not going to take too much risk, that it would not succeed,
+00:23:19   but also take enough risk to advance our, our progress, which was the Apollo way.
+00:23:24   So we had that.
+00:23:25   We kind of had that in our brain as we were going to go fly.
+00:23:27   And then of course, you know,
+00:23:28   in the run up to Artemis two, as after Jared joined us as our leader,
+00:23:32   you know,
+00:23:32   we came to talk to you guys
+00:23:34   in February 2026 as we were having problems with the pad
+00:23:37   about how we were really going
+00:23:38   to change the way we were doing this because we had reached it, we had seen it,
+00:23:42   the minister had seen how we were doing business and we had decided,
+00:23:45   you know what? We have the support.
+00:23:47   We have the alignment, we have the we have everything is coming together.
+00:23:50   All these things that we had talked about doing, we need to do them.
+00:23:52   We need to get focused.
+00:23:53   We need to start thinking about how to make these things work the right way.
+00:23:56   And so that's what happened in February of 2026
+00:23:59   when when we were in the in the Artemis two launch campaign,
+00:24:02   you know, we had the ideas, but now we had the power
+00:24:05   to execute the alignment activities that we had been thinking about doing.
+00:24:09   You know?
+00:24:10   And again, the focus again was about focusing on rate, focusing on reliability,
+00:24:14   not making too many development choices too early,
+00:24:17   which is why we made the choices we did with the mobile launcher,
+00:24:19   which wasn't going to converge at that point with exploration.
+00:24:21   Upper stage
+00:24:22   was going to be a brand new stage that had to be fielded for a landing.
+00:24:25   We wanted to move back to a place where we, we we had confidence in the machines,
+00:24:28   understanding the rate where we were, but just enough to give us the opportunity
+00:24:32   to put together missions that made sense.
+00:24:35   So that was February when but again, you know,
+00:24:39   when when we think about ignition, ignition happened just a month afterwards.
+00:24:43   That was it was about particular programs.
+00:24:45   We made ambitious, objectives, ambitious ideas about what we need to do,
+00:24:50   putting focus on the in the future of a of a nuclear NASA,
+00:24:53   accelerating our timelines to the point in which that aligns with our policies,
+00:24:56   but also accelerating to a point where we know we can achieve them.
+00:24:59   If we just focus on rate and focus on the things that
+00:25:02   that we really need to focus on.
+00:25:03   And but really what it was about was about contemplating
+00:25:06   what the NASA workforce would needs to be working on,
+00:25:09   what it needs to be working on now, and what we need to build
+00:25:12   inside the capabilities of the workforce to do the amazing missions
+00:25:15   that we're going to do that only we can do,
+00:25:16   which is where we sit in the spectrum of the entire world space community.
+00:25:22   So we have to
+00:25:22   line the way we were trying to align, the way we work on the things we work on.
+00:25:25   But we also know that you know, that and that alignment occurs
+00:25:30   in those capabilities occur when we recognize that when we
+00:25:34   when we buy things, when we make things, especially when we make things,
+00:25:37   when we make these incredible machines, we get we get something for free.
+00:25:40   And that's something we get for free is the is the is a trained, capable workforce
+00:25:45   that knows how to take risks,
+00:25:47   that knows how to design new things, that knows how to do the near impossible.
+00:25:51   That was the goal.
+00:25:52   The goal is to build that capability for the next 20 years.
+00:25:56   And so the, the, the in the re-alignment, the core competency development.
+00:26:01   That's what the that's what those things are really about.
+00:26:03   It's about this workforce and about unleashing them
+00:26:05   and giving them the skills to do those things.
+00:26:08   So, you know, you've you've heard a lot of folks
+00:26:10   probably in my chair before say we need to do more work.
+00:26:13   We our engineers need to smell like math and hardware again.
+00:26:15   And that's the that's the idea.
+00:26:16   But the reality is there's a way to do that too.
+00:26:19   We can't just snap our fingers and say that that's what we want to do.
+00:26:22   So let's go do it. We need to get better at this.
+00:26:25   And so with my with my role now, you know, it's about focusing on
+00:26:29   how we build what we're building, but also how we build them.
+00:26:32   What are we doing with our design and construction standards?
+00:26:34   What are we doing with our in-house procedures?
+00:26:36   How are our machine shops and production capabilities aligned towards those things?
+00:26:40   Are they up and running?
+00:26:41   Are the machines humming and thinking about the NASA workforce?
+00:26:45   Not as ten different places where we build things,
+00:26:47   but as one integrated
+00:26:48   workforce, one production enterprise that is able to fill gaps.
+00:26:52   And we need to, but also start things out if we need to do that too.
+00:26:56   And Jeremy's going to show some great examples of this.
+00:26:58   So this will help our mission succeed and will help, you know, invest.
+00:27:03   Just help us realize that we have a workforce
+00:27:05   that's hungry to build and we need to unleash them.
+00:27:07   That's what this is.
+00:27:08   That is what a lot of the strategic arc has been about.
+00:27:11   And that's how I think we're going to get there.
+00:27:12   But there are key enablers in the way
+00:27:14   we conduct our engineering enterprise to make that happen.
+00:27:17   So, you know, this doesn't happen.
+00:27:19   Of course.
+00:27:20   You know, like I said, we've had these ideas,
+00:27:22   but what is really aligned here is to support,
+00:27:24   you know, first invigorated NASA workforce. That's
+00:27:27   by leadership,
+00:27:29   the support of our stakeholders in the administration and Congress,
+00:27:33   the resources and the flexibility they've given us, the clarity of vision
+00:27:36   that the administrator has given us and a leadership team
+00:27:39   that we have aligned around that's ready to prioritize.
+00:27:41   NASA prioritized one NASA over over everything else.
+00:27:45   So that's what's different.
+00:27:48   Jeremy's going to show, you know, that this is a bit more than just words
+00:27:51   that we're putting this to practice.
+00:27:52   I think the performance that you're seeing here in the VA
+00:27:54   be is, is is proven and it's just going to get better.
+00:27:58   And, you know, as I said before, the ideas are important to
+00:28:01   the vision is important.
+00:28:02   But it takes courageous impatience to do what what Jeremy's team is doing.
+00:28:05   And that's what they're doing every day.
+00:28:07   But I would tell you the most important thing
+00:28:09   I want to end with, and before I hand it over, is that,
+00:28:11   you know, the team at NASA, our industry partners,
+00:28:14   international partners, they've heard the call
+00:28:17   and they have been open to change.
+00:28:18   And this kind of change is hard, especially when you when we push as fast
+00:28:21   as we need to in the race that we're in, it's very it's very hard.
+00:28:24   But they have been willing to make the hard sacrifices to make this possible.
+00:28:27   They're the ones they're going to carry this forward.
+00:28:29   They're the ones that are going to they're going to be here 20 years from now.
+00:28:31   They're going to be part
+00:28:33   of this generation that that decided that we were going to do the near impossible.
+00:28:37   And if we're right, and if these things work,
+00:28:39   that we're going to have an asset for the next 20 years
+00:28:41   that will that will continue to be the light that shines in the world,
+00:28:44   that can help us teach the world how to build a planetary scales,
+00:28:48   how to build these skills, and how to build these things to stay.
+00:28:51   And that is the goal.
+00:28:52   That is the goal of what we're trying to do.
+00:28:53   And I think that what you'll see is just us getting started here.
+00:28:56   But these missions are going to are really going to change that.
+00:28:59   And I'll hand it over to Jeremy before I do.
+00:29:01   I have to say, you know,
+00:29:04   Jeremy and I started working together
+00:29:05   when I joined Artemis after space station, about five years ago.
+00:29:09   And I have been so impressed with the way he has taken the reins here.
+00:29:13   He's an incredible leader, and he is the right person for this job.
+00:29:17   We support him 100%.
+00:29:18   I just want you to understand,
+00:29:19   like the task we have given him is almost monumental.
+00:29:22   I certainly when I was earning the program, couldn't
+00:29:24   get anywhere close to the performance that he's been getting out of it.
+00:29:26   And I'm just incredibly honored to to hand it over to him.
+00:29:29   Go ahead, Jimmy, thank you.
+00:29:32   And thank you both for your absolutely laser focused leadership.
+00:29:35   What I will tell you is across the board, the Artemis team have united behind
+00:29:39   the vision. They're excited about it.
+00:29:41   And what you just saw with the core stage and the Transferal is just an example.
+00:29:45   Six months ago when we asked the team to go
+00:29:47   do some of these things, they didn't know it could be done right.
+00:29:50   And so they're like, oh, it might take longer.
+00:29:53   We sat down and we worked through every schedule, every option,
+00:29:57   what they needed, and they have performed in a way that I cannot be more proud of.
+00:30:01   So I get to sit up here and represent the thousands of men and women
+00:30:05   working on Artemis across the country, and I cannot be more proud to do it.
+00:30:09   But they are sacrificing nights, weekends because they believe in the mission
+00:30:12   that's been given to them.
+00:30:14   And it is really an honor to to represent their work to you guys today.
+00:30:18   So within our Artemis team, we have been laser focused on driving progress.
+00:30:24   Really, to get to our boots on the 2028 timeline,
+00:30:27   we're fighting daily to increase the pace and value of our missions.
+00:30:30   We're strengthening
+00:30:31   the spaceflight workforce, we're rebuilding core competencies,
+00:30:35   and we're onboarding the key talent we need in order to achieve these goals.
+00:30:39   What I'm seeing in kind of what both the administrator
+00:30:42   and I'm it spoke about, is that these workforce investments
+00:30:44   are already paying dividends, both in our technical operational foundations,
+00:30:48   but also in our progress towards Artemis three.
+00:30:51   So I'm going to give you a little bit of updates on Artemis three.
+00:30:53   I will tell you, there's been a lot since we last spoke, so it's going to take
+00:30:57   a little while to sit back and I'll let them jump in as we need to.
+00:31:01   But so so what we're seeing, right, is we're using the workforce
+00:31:05   that we're talking about.
+00:31:06   We have key personnel embedded at production facilities, at vendors,
+00:31:09   and we've empowered them with the decision authority to resolve issues.
+00:31:12   And we're seeing issues resolved in hours rather than days or weeks.
+00:31:17   And if you know anything about spaceflight hardware, there's always issues.
+00:31:20   And that time, those hours make a huge difference.
+00:31:22   And by doing so,
+00:31:23   we're seeing our processing times cut in half in some cases.
+00:31:27   And and more.
+00:31:29   We've actually reduced our resolution times for non conformance by up to 85%.
+00:31:34   So for Artemis three as you just saw in the VAB
+00:31:36   we have the hardware coming together.
+00:31:37   The boosters are stacked, the core stages coming together.
+00:31:40   And all of these pieces are being built tested and integrated in Florida now.
+00:31:46   So what we're going to move to now is I'm going to talk a little bit
+00:31:49   about where we've gotten to on Artemis three.
+00:31:51   It has been a significant few months.
+00:31:54   We've struck a mission baseline.
+00:31:55   And as you know, Artemis three is bringing together NASA space and Blue Origin.
+00:32:01   We're launching three of the most powerful rockets in the world and undertaking
+00:32:05   what is likely the most complicated launch campaign ever undertaken.
+00:32:10   So I'm going to walk you through the concept of operations for this mission.
+00:32:13   The graphic that will come up on the screen gives you a really good idea
+00:32:17   of what we're talking about as simply as we can.
+00:32:21   So we have baseline, a 14 day mission.
+00:32:24   So that capability we can extend up to 17 days because
+00:32:27   you know whether can happen could delay a launch things along those lines.
+00:32:31   But every day of this mission is built around specific tests that reduce risk,
+00:32:35   give us valuable science, and allows us to test out our capabilities
+00:32:39   before we go and undertake the lunar landing.
+00:32:42   The first sequence in this launch campaign
+00:32:45   is going to be the Blue Origin launching its Blue Moon test lander.
+00:32:48   And so as we've talked before, Artemis three is a low Earth orbit mission.
+00:32:52   And so prior to that New Glenn launch,
+00:32:54   what we're already going to do is we'll have SLS out at the launch pad.
+00:32:57   We would have conducted a wet dress rehearsal,
+00:32:59   and we're going to do everything we can
+00:33:01   to ensure that that vehicle is ready to go as quickly as we can.
+00:33:05   After that first Blue Origin launch,
+00:33:07   the Blue Moon test lander can loiter for up to a month in orbit,
+00:33:10   but end of the day, we want to minimize that risk.
+00:33:13   And so we want to get the crew on orbit and made it up as soon as we can.
+00:33:16   Thereafter.
+00:33:18   Once in orbit, the Blue Origin team will make sure the vehicle is healthy
+00:33:20   and ready, and to support our rendezvous and doctor operations with Orion.
+00:33:25   And just to give you a little bit of a feel, the blue
+00:33:28   the Blue Moon lander is going to allow Orion to dock the crew to ingress,
+00:33:32   and carries many of the same systems of the lunar lander will around the moon.
+00:33:36   Some of those systems, some of the things that we really get to buy down for,
+00:33:39   for me, first and foremost is what we call
+00:33:41   our ecosystems, our environmental control and life support systems.
+00:33:44   Those are tricky to build.
+00:33:47   That was one of our big objectives and Artemis two,
+00:33:49   but we're also going to be testing out
+00:33:50   our reaction control systems, our tanks, our valves, our thrusters,
+00:33:54   the articulating solar arrays, active thermal control systems and radiators.
+00:33:59   The lunar crew module primary structure.
+00:34:01   It's the first build of it.
+00:34:02   It's going to be the exact same for Artemis
+00:34:03   three and tons of other things, including our software,
+00:34:07   flight computers and avionics systems, building, testing and flying.
+00:34:11   These and Artemis
+00:34:12   three will help us understand
+00:34:13   and learn as much as we can from Blues operations during this flight.
+00:34:16   It's similar to how we've started to take an evolved approach between Artemis
+00:34:20   one two and now three, and it sets us up for lunar landing, and for
+00:34:25   the next vehicle in the sequence is going to be the SLS.
+00:34:28   So we launch Orion into what is what we call an elliptical orbit
+00:34:31   at 16 by 975 nautical miles.
+00:34:34   And over the first day, Orion is going to transition from that higher altitude
+00:34:38   down to about 300 nautical miles.
+00:34:40   And that's really about getting thermal stability.
+00:34:42   Orion was built as a deep space vehicle.
+00:34:45   And so we're going to have to really manage
+00:34:47   the thermal environments, which are higher in a low Earth orbit.
+00:34:50   The crew is going to spend the first two days
+00:34:51   checking out the Orion spacecraft and setting up for proximity operations.
+00:34:55   During that time, Orion will maneuver down to a 237 nautical mile rendezvous orbit.
+00:35:01   And that's where we intend to meet the Blue Origin lander.
+00:35:03   On flight day three, Orion performs the first major test of the mission,
+00:35:07   and this one's going to be a big one.
+00:35:08   It's rendezvous and docking with the Blue Moon test lander.
+00:35:11   This is where we learn how both Orion and Blue systems operate together.
+00:35:15   Their guidance systems, laser navigation, control,
+00:35:18   communications all together in real world conditions.
+00:35:22   Over the next two days, the crew will conduct operations docked with Blue Moon.
+00:35:26   They're going to open up the hatch, they're going to enter the lander.
+00:35:28   They're going to the environmental controls.
+00:35:30   The life support systems
+00:35:32   will confirm that the spacecraft can maintain the right atmosphere pressure.
+00:35:36   And we're also going to test emergency scenarios, dual vehicle control.
+00:35:40   And we're going to put our mission control teams through their paces
+00:35:43   on around flight day six.
+00:35:45   After those operations are complete, Starship launches from Florida.
+00:35:49   And so Orion will then undock from Blue Moon and adjust its orbit
+00:35:52   to a 206 nautical mile rendezvous orbit with Starship on Flight Day eight.
+00:35:58   The starship for Artemis three has a docking system
+00:36:00   that's built onto the nose cone, and it's letting us conduct an orbit
+00:36:03   testing with the second very different lander.
+00:36:05   And if you've seen some of the
+00:36:08   Starship images, a very large vehicle.
+00:36:10   So we want to learn how to control attitude together,
+00:36:13   how we're going to fly these vehicles together and how we're going to operate.
+00:36:16   The demonstration with Starship is shorter, about two hours.
+00:36:19   The crew will not enter the Starship
+00:36:20   during the mission, but it gives us critical data
+00:36:23   and allows us to really understand the forces of docking,
+00:36:26   how we're going to push, how we're going to work together.
+00:36:29   Once Starship operations are complete, Orion and the crew have the remaining days
+00:36:32   available to for additional test objectives before needing to come home.
+00:36:36   There is literally every hour already planned out in the timeline.
+00:36:40   We are packing it with science, with mission objectives,
+00:36:43   but three of the big ones that I really want to hit on
+00:36:45   is we have our Orion crew survival suit evaluations.
+00:36:48   So we didn't get those completed during Artemis two.
+00:36:51   And they're really important
+00:36:52   for contingency scenarios when you're in a lunar flight.
+00:36:54   If we lose pressure in the cabin, things like that, this is a really big one.
+00:36:57   We want to get on this mission.
+00:36:59   We're also conducted
+00:37:00   docking, sensor test, acoustic, acoustic and thermal measurements.
+00:37:03   And we're going to perform human factors assessments inside Orion, as well
+00:37:06   as a wide range of science and technology demonstrations.
+00:37:10   End of the day, the mission the full 14 days is packed the entire time
+00:37:15   with science, with objectives that are really each buying us down risk
+00:37:20   to go into some of the science,
+00:37:22   we're including a series of
+00:37:24   studies focused on human health and biological science, testing concepts
+00:37:27   for future missions on the moon and host of Earth and Sun observations.
+00:37:31   Our human research program is going to conduct four studies
+00:37:34   that build upon the Artemis two experiments,
+00:37:36   and they're going to conduct a proof of concept study for how crew could perform
+00:37:40   health related assessments and situations where mission control isn't available.
+00:37:44   Those are going to be critical lessons
+00:37:45   learned as we build out our moon base and have our lunar aspirations,
+00:37:49   we're going to perform Earth and Sun observations
+00:37:52   that will take place to continue training crew and critical observation skills,
+00:37:56   and it leverages the distinct orbital characteristics
+00:37:58   of where we're going to be in this mission.
+00:38:00   Everything we do on Artemus three is designed to reduce risk for our future
+00:38:03   lunar landing missions.
+00:38:05   And then when combined with the Mark one landings
+00:38:08   with the additional Starship launches with our uncrewed demonstrations,
+00:38:12   make us very comfortable with the risk level.
+00:38:14   We're going to go take on Artemis for
+00:38:17   big picture, though.
+00:38:18   We're providing the choreography of a multi launch campaign.
+00:38:21   We're teaching these teams how to work together, how to make critical, real time
+00:38:24   mission decisions all in an environment that is low Earth orbit,
+00:38:28   where if something goes wrong, we can come home much more quickly.
+00:38:32   Let's see. All right.
+00:38:34   So let's talk about some of the fun stuff which is the crew and hardware progress.
+00:38:39   So since being assigned to the Artemis three mission on June 9th, Randy, Luca,
+00:38:44   Frank and Andre
+00:38:45   have already completed more than 350 hours of classroom instruction.
+00:38:49   They participated in 22 integrated simulations with the flight control team.
+00:38:53   Our flight control team in Houston has already conducted
+00:38:56   55 mission simulations, preparing mission control
+00:38:59   to safely and successfully execute our missions at KSC.
+00:39:03   The launch team is already training heavily to keep the muscle memory alive.
+00:39:07   They've already performed 100 hours in simulations with Cry on Countdown sims,
+00:39:11   as you can see in the video behind you.
+00:39:14   We're also really well advanced with our rocket hardware.
+00:39:17   I want to put stop some for integrated EEGs,
+00:39:20   exploration ground systems, and Space Launch System teams.
+00:39:22   For a second, they have demonstrated
+00:39:24   just absolutely amazing endurance efforts and creativity.
+00:39:28   The minute division for
+00:39:30   three was announced, their teams began accelerating booster deliveries.
+00:39:33   And actually, we had a call that evening of the ignition event to get boosters
+00:39:36   delivered earlier and laying out plans to out operations to that end.
+00:39:41   Stacking was completed at the end of September.
+00:39:44   That's a pretty big deal
+00:39:44   when you think it's just five months after we just landed Artemis two.
+00:39:49   And then for some additional perspective, we were able to cut the time
+00:39:51   it took to prepare the booster segments for stacking, and half and booster
+00:39:55   stacking operations were completed in 20% of the time
+00:39:59   our were cut by 20%.
+00:40:01   The team has been has been doing this by a number of different things.
+00:40:04   NASA's on the floor.
+00:40:06   They are leading. They're bringing decision velocity.
+00:40:08   They're incorporating lessons learned.
+00:40:10   We're improving our requirements,
+00:40:12   simplifying, and we're getting creative on how to perform work in parallel.
+00:40:16   Meanwhile, as you heard earlier, we're getting ready
+00:40:17   to integrate the core stage with the boosters.
+00:40:19   And so we have some pretty cool images of that coming through.
+00:40:23   And then,
+00:40:25   there you go.
+00:40:26   Which again, just for perspective, that is the absolute coolest lift
+00:40:30   I've ever seen in my life.
+00:40:31   220ft long.
+00:40:32   You got two cranes. You're going vertical
+00:40:35   in the historic vertical Assembly Vehicle Assembly Building.
+00:40:37   It's pretty exciting.
+00:40:38   And I was I was getting images and pictures
+00:40:41   all day yesterday from everyone on the team.
+00:40:43   They can't be more excited about what we're doing.
+00:40:46   When we talk about kind of
+00:40:47   the engines there at the bottom, just so you know, if you
+00:40:50   if we go to this next photo, we have the L3 Harris facility
+00:40:52   in Canoga Park, California, and we're actually building up
+00:40:55   a large inventory of engines ready to go for this next vehicle as well,
+00:41:00   because we have kept the team proficient and immediately rolled into Artemis three.
+00:41:03   We've seen the team
+00:41:04   able to leverage lessons learned, we're taking fewer non-conformists,
+00:41:08   and we're resolving issues much more quickly.
+00:41:10   This isn't because we're cutting corners or doing things less safely.
+00:41:15   We're exercising muscle memory.
+00:41:17   And rather than building it again, three years in between
+00:41:20   losing workforce, we immediately rolled into the next one.
+00:41:23   The mobile launcher was back in.
+00:41:24   The vehicle is simply building 17 days after launch.
+00:41:27   You compare that to between Artemis one and two.
+00:41:29   It is a world of difference.
+00:41:32   With this, we plan to keep that muscle memory going.
+00:41:34   We want to roll out for a tanking test
+00:41:35   with the boosters and core stage in the coming months.
+00:41:38   And this is about testing out critical systems,
+00:41:40   but also about keeping our team performing the reps and staying ready.
+00:41:45   This configuration is what we're going to call a short stack configuration.
+00:41:48   We will not have the space or Orion on top.
+00:41:49   It's just going to be the core stage and the boosters.
+00:41:52   But more importantly, it allows us to test new hardware
+00:41:54   where we previously saw liquid hydrogen leaks.
+00:41:57   And so I'll start kind of showing some of this photo,
+00:41:59   because this is just kind of an example
+00:42:01   of how we've been implementing some of this.
+00:42:03   After Artemis two, we knew we needed to change out what we call the quick
+00:42:06   disconnect, because we had leaks of hydrogen on Artemis one and two.
+00:42:10   The reason why we hadn't done it was it was going to cost
+00:42:13   tens of millions of dollars and about multiple years.
+00:42:16   So let's see an April
+00:42:18   time frame right around maybe late March,
+00:42:21   when we had kind of the last wet dress rehearsal and saw some of these leaks.
+00:42:25   Again, we kicked off a team internal to NASA.
+00:42:29   They decided to bring the work in-house.
+00:42:31   They leverage our unique experience where we redesigned it, fabricated it,
+00:42:35   and we already have it
+00:42:36   in testing less than five months for an absolute fraction of the cost.
+00:42:39   And so this is what we can do and must do more of going forward,
+00:42:43   both for the taxpayer and what our cadence
+00:42:45   is going to demand of us in the space race.
+00:42:47   NASA needs to be expected to do this kind of work,
+00:42:49   and we have some of the best technical knowledge in the industry to do it.
+00:42:53   It's an example of how we're taking the handcuffs off
+00:42:55   of some of our engineers and allowing them to lead.
+00:42:59   Next up is probably my favorite example
+00:43:02   of something that we have done recently, which is the spacer
+00:43:05   that's going to fly in Artemis three in place of the upper stage.
+00:43:08   So when we pivoted to a low Earth orbit mission, the SLS team
+00:43:12   quickly came back and said, we don't need the upper stage for that.
+00:43:16   Core stage has plenty of performance to drop us in the orbit we need.
+00:43:19   So rather than waste that critical hardware and the cost of that upper stage,
+00:43:23   the ISPs, we developed the idea of a spacer to keep the interfaces the same.
+00:43:27   As you see in this footage.
+00:43:28   Our Marshall and SLS teams moved at a speed that is absolutely blown
+00:43:32   my mind.
+00:43:33   They finished the design, they got the material,
+00:43:35   they fabricated it all in house.
+00:43:37   This is since the hardware is done and will be largely delivered
+00:43:41   to KSC in the next couple of months.
+00:43:43   There is no contracting, no one necessary overhead.
+00:43:45   We had these capabilities.
+00:43:47   We unleashed them to go do it.
+00:43:48   And it's some of the fastest work I've ever seen.
+00:43:51   As for the spacecraft, the Orion crew and service module
+00:43:54   are fully mated and going through integrated testing
+00:43:56   in the Operations and Checkout building just down the road,
+00:43:59   we got more than 95% of the Orion hardware integration complete.
+00:44:02   Our remaining work is finishing out
+00:44:04   some of the crew systems and doing critical environmental testing,
+00:44:07   giving how successful Artemis
+00:44:10   two was with our optical comm capabilities.
+00:44:13   Getting imagery back, we actually decided in the March time
+00:44:17   frame to add two Starlink terminals to the vehicle
+00:44:19   to improve the imagery quality and the down links.
+00:44:21   So again, this is another example where we were able to change on a dime.
+00:44:25   We quickly implemented the hardware, and we actually have those two terminals
+00:44:30   going on this week being installed.
+00:44:33   Our goal is to increase
+00:44:35   parallel production, reduce timelines, and make Orions available sooner.
+00:44:39   And to that goal, we also have approved more than 250 components to be removed
+00:44:43   from the Army two spacecraft and reused for future flights.
+00:44:48   This is going to help us to accelerate our readiness
+00:44:51   and decrease our dependency on long lead vendors and supply chain.
+00:44:56   That's how we get the set, the stage set for our moon based ambitions.
+00:45:00   So let's see.
+00:45:02   Let's talk about the lander test articles.
+00:45:04   So work with our lander partners Blue Origin.
+00:45:06   And SpaceX is progressing really well for both our three and four.
+00:45:11   I think Blue Origin's New Glenn team has amazed the world
+00:45:14   with their progress for return to flight after the incident in May.
+00:45:17   We're working closely with them.
+00:45:18   We have over 100 NASA team engaged throughout Return to Flight, engaged
+00:45:22   with the FAA lander production, and I have seen Blue Origin mobilize
+00:45:26   an absolute army working around the clock to get them back to flight.
+00:45:31   This picture here is of their next booster headed to their integration facility.
+00:45:35   And so Blue Origin is shooting for pad operations to start back up in
+00:45:38   November with the first return to flight launch of New Glenn soon thereafter.
+00:45:42   Their design for the Artemis three lander test article is in good shape.
+00:45:45   We have gone through design reviews, we've been participating with them,
+00:45:48   and they have parts coming together from across the United States.
+00:45:52   And I will tell you, I see that team fighting for every single day
+00:45:54   figuring out how to shave ours off.
+00:45:57   The test article crew cabin is currently being built with pressure
+00:45:59   testing and full integration of the Mach two test lander slated for early 2027.
+00:46:04   But NASA is not just standing by.
+00:46:06   We're working closely with them to embed some of our best people,
+00:46:08   to help on software, to help on welding, to help on thruster development.
+00:46:12   And they're using NASA facilities in a lot of these instances.
+00:46:16   So to give me a minute to stop talking, we have a video.
+00:46:19   We have a video from Blue Origin, including the return to flight efforts,
+00:46:22   Mach one work that will inform Mach two,
+00:46:24   and hardware progress for their Artemis missions.
+00:46:27   So why don't we cue that video?
+00:48:31   I really love that video.
+00:48:32   And I love again some of the work we're doing.
+00:48:34   And what we're seeing from our leadership to right is, is
+00:48:37   they are absolutely walking the walk.
+00:48:40   Every time we run into a supplier issue, a priority issue
+00:48:44   across the industry, Administrator Isaacman are immediately on the phone.
+00:48:48   They're immediately put in pressure.
+00:48:49   We're immediately going out and helping to make things happen, and it's
+00:48:52   really been an absolute impressive or undertaken.
+00:48:57   So let's see. Let's move on to to space.
+00:48:59   And so as many of you know, space
+00:49:01   launch their first orbital flight with Starship Flight 14 in late September.
+00:49:04   And that was using their version three Starship.
+00:49:07   It had important upgrades from the previous version.
+00:49:09   And really I mean was was a pretty phenomenal flight.
+00:49:12   All in all, the space and NASA teams have conducted a data review of the flight.
+00:49:17   They're making excellent progress towards flight 15,
+00:49:20   which I think will absolutely be awesome to see because it could likely
+00:49:24   be a return to launch site and a catch of both the Booster and Starship.
+00:49:28   Both vehicles have already been cryo proofed.
+00:49:30   Improvements are being worked to address lessons learned from flight 14.
+00:49:34   As you know, SpaceX
+00:49:35   takes a test, learn and prove approach, and so we're seeing lots of hardware,
+00:49:39   lots of quick changes and an absolute blistering pace of production.
+00:49:43   As an example, SpaceX identified the root cause of multiple Raptor
+00:49:46   engine relight failures at boost back and landing.
+00:49:49   They implemented several quick fixes for flights 13 and 14
+00:49:53   to improve their chances to reach more test objectives.
+00:49:55   And then they already have permanent hardware improvements coming for flight 15
+00:49:59   when they start flying an improved version of the Raptor.
+00:50:03   These sorts of changes in this timeline
+00:50:04   would be unthinkable in standard industry history.
+00:50:07   And so, you know, again, as we expect to see
+00:50:11   SpaceX's next Starship flight, probably in the November timeframe,
+00:50:15   we also expect to see these timelines between flights get smaller and smaller.
+00:50:19   Each one of those flights is going to be critical lessons building confidence,
+00:50:23   reducing risk towards our lunar ambitions.
+00:50:26   The image that will come up here is of the Starship production line,
+00:50:30   and I think that picture says a thousand words of just what the future holds
+00:50:34   and what we will be able to to achieve together.
+00:50:37   SpaceX is making progress also here at the Kennedy Space Center, building out
+00:50:40   the pad for Starship with eyes towards the first launch of Starship from Cape.
+00:50:44   In the coming months, the entire skyline of KSC you can see,
+00:50:48   is also changing as they finish the new Giga Bay,
+00:50:50   and they build out the infrastructure needed for Starship operations in Florida.
+00:50:55   For Artemis three, the space test lander article
+00:50:58   will have a passive docking system, as we mentioned, and on its nose cone,
+00:51:01   which will be integrated several weeks before flight.
+00:51:03   But they're already making great progress on that.
+00:51:05   The design is done
+00:51:06   as well as the aero cover to protect it, and we're looking at concurrent
+00:51:10   fit check testing of that next month at NASA marshall.
+00:51:14   So while I'm personally excited about Artemis three, I am also extremely
+00:51:19   eager to see the upcoming propellant transfer demonstration missions.
+00:51:23   So this is going to be a first of its kind space
+00:51:26   mission, where they're going to launch two starships
+00:51:28   in quick succession, one from Boca Chica, one from the Kennedy Space Center.
+00:51:32   And they're going to prove out how how propellant transfer works on orbit
+00:51:36   to a depot that will then again, this is all risk
+00:51:40   mitigation and building us up towards our eventual lunar campaigns,
+00:51:44   the hardware and concepts I've already laid eyes on with them.
+00:51:47   We went through it in detail.
+00:51:48   They're very mature, and SpaceX is targeting this demonstration
+00:51:52   for early 2027.
+00:51:54   So in the next video, we'll take a look at the progress
+00:51:56   through making across the board to support Artemis three and beyond.
+00:54:02   That's pretty awesome.
+00:54:05   All right.
+00:54:05   So that's kind of the progress on Artemis three what we're doing there.
+00:54:09   I'm going to go into Artemis for progress.
+00:54:10   So you can understand where we're at on our lunar mission,
+00:54:13   because we are not slowing down with Artemis three.
+00:54:15   And we have teams working both things and great parallel activities.
+00:54:19   We have an asset leadership team that is out on the field every day,
+00:54:22   working with vendors to drive outcomes just like they are
+00:54:25   for Artemis three, for everything on Artemis four on Orion.
+00:54:29   Our crew and service modules are both at KSC.
+00:54:31   They're undergoing installations and testing,
+00:54:33   and in this image you can actually see our mission specialist, Andre
+00:54:37   Douglass from Artemis three stepping inside the Artemis four spacecraft.
+00:54:41   Engineers have also completed bonding tiles on the Artemis four.
+00:54:44   Heat shield and gap filling is in work.
+00:54:47   As you can see there, we're coming quite, quite far along
+00:54:51   on the SLS side, we're a final processing.
+00:54:54   Inspections of the Rs 25 engines are ongoing at Stennis Space Center,
+00:54:58   as well as preparations and testing of liquid hydrogen and liquid
+00:55:01   oxygen tanks at the assembly facility in New Orleans.
+00:55:04   What you see here is an image of our Artemis four LH two tank.
+00:55:07   And so again, we are starting to stack up hardware and get it out the door,
+00:55:11   which again will allow us to improve that muscle memory
+00:55:14   and get more flights off our teams.
+00:55:16   And machine and KC are working day
+00:55:18   and night, ensuring core stage four is ready for flight by early 2028,
+00:55:22   with Core Stage five ready later that year.
+00:55:26   As you know, our team has been focused on what we can do
+00:55:29   to accelerate our lunar landing and return American astronauts to the moon
+00:55:34   as well.
+00:55:34   As the administrator spoke about stepping back, looking at our architecture,
+00:55:38   really trying to understand what we can do to reduce risk.
+00:55:41   And so that's been a major focus of the last several months.
+00:55:44   It's been a deliberate effort, including where we could simplify,
+00:55:47   deciding where we could simplify our requirements,
+00:55:49   streamline designs, and improve mission probabilities of success.
+00:55:53   These efforts give us options
+00:55:56   which we did not previously have in some instances.
+00:55:59   I'm going to give you a couple
+00:56:00   of examples of that and then kind of take you through our thought processes.
+00:56:04   First up is the sortie suit, which I believe
+00:56:07   some of you may have heard about at this point.
+00:56:10   NASA and an axiom are advancing both our baseline suit as well as what
+00:56:15   we now call a tailored configuration, the sortie suit for moonwalking
+00:56:19   to use during our earliest early Artemis missions.
+00:56:22   What you see here is a rendering of the sortie suit and our original requirements.
+00:56:27   We were building a design to an eventual end state that far exceeded
+00:56:31   what we would need in these early missions.
+00:56:33   The time durations were going to be on the moon,
+00:56:35   the amount of hardware we can bring with us, and simply put,
+00:56:40   the complexity of those initial added risk and testing added risk to the design
+00:56:44   of the landers and the sortie suit directly address those issues.
+00:56:48   We were able to cut the suit mass and half from about 500,
+00:56:52   a little over 500 pounds to about 250 pounds.
+00:56:55   And when you think about what has to be delivered
+00:56:58   to the lunar surface, that is a really big deal.
+00:57:01   This is all about building and design margin for our landers, creating evolving
+00:57:05   capabilities that are intended to grow with our mission.
+00:57:09   The design of the sortie suit leverages our existing production capabilities,
+00:57:12   our infrastructure, our supply chain efficiencies with axiom
+00:57:16   using many of the certified components of the baseline suit,
+00:57:19   as well as already decided in design interfaces with our landers.
+00:57:23   The sortie suit is intended for short, targeted, science driven spacewalks
+00:57:26   near the lander, but it also allows for quick turnaround
+00:57:29   between EVAs during the early missions, and can be worn by astronauts as they land
+00:57:34   on an ascend from the lunar surface and a lunar lander similar to Apollo.
+00:57:38   We've set a minimum surface
+00:57:40   Eva duration for the sortie configuration suit of at least two hours.
+00:57:44   We anticipate we'll be able to operate longer,
+00:57:46   but every minute of our first service EVAs will allow us to reduce the unknowns
+00:57:49   and take out any unnecessary conservatism while maintaining our safety controls.
+00:57:54   Over subsequent missions, the EVAs will become longer and duration
+00:57:57   longer, transverse and a more aggressive terrain and thermal environments.
+00:58:01   But if history has taught us anything
+00:58:03   evolving our designs rather than jumping to an end state, it's
+00:58:05   going to be the right way to move ahead quickly.
+00:58:08   We'll be able to use the sortie suit configuration
+00:58:10   for missions that are short duration, and then bring on the baseline suit
+00:58:14   for longer missions with moon base that require construction, longer duration
+00:58:17   surface days, and mission plans that reuse suits across multiple crew visits.
+00:58:22   This is all about proactively addressing early Artemis mission
+00:58:25   challenges and not going straight to the end state with lunar surface EVAs.
+00:58:28   Instead, we're taking an iterative approach.
+00:58:32   We continue to plan to do the demonstration of the baseline spacesuit
+00:58:35   on the space station in 2027, because we're keeping these two lines
+00:58:38   moving in parallel.
+00:58:39   This represents a significant risk reduction activity for Artemis four,
+00:58:43   because more than 50% of your life support system components
+00:58:46   are the same, it's going to be able to give us good test information.
+00:58:49   And then axiom and NASA are working together to complete development, training
+00:58:53   and the NBL to ensure that our teams are well prepared
+00:58:57   for a future lunar excursion activities.
+00:59:01   We're using a similar approach with the SLS rocket.
+00:59:04   So as we step back and we looked at what was needed to reduce our risk,
+00:59:08   improve design margins and give ourselves some flexibility,
+00:59:11   we are now carrying two configurations of the SLS upper stage.
+00:59:15   The first is the ISPs, which is currently available.
+00:59:17   And as you know, we don't have to fly an Artemis three.
+00:59:19   So we got it in the bar and ready to go.
+00:59:22   We are also going to add in a stretch Centaur upper stage,
+00:59:26   but keeping Artemis three in Leo again, the ISPs is available and ready to fly.
+00:59:30   But when we switch from the US to the Centaur, we did so very deliberately.
+00:59:35   We simply did not have confidence that a US could meet our timelines,
+00:59:38   or the cost and schedule growth that we were seeing was acceptable.
+00:59:42   The Centaur is a vehicle that is in production that NASA
+00:59:45   and you will know well, and one that is capable of achieving our missions.
+00:59:50   I have personally visited Decatur, and I will tell you, the factory
+00:59:53   that I've seen there is able to sustain the build rate that we're looking for
+00:59:57   and to get us hardware quickly.
+00:59:59   And it has great flight heritage.
+01:00:02   So when we talk about the stretch center, what we're doing there is we're adding
+01:00:05   50% increase propellant capacity compared to the standard Vulcan Center five.
+01:00:10   This lets us get more mass to trans lunar injection orbit.
+01:00:14   And when combined with the kick stage that's under final study,
+01:00:17   could allow us to get Orion to what we call a low lunar orbit.
+01:00:20   That may not sound like a big deal, but when you're talking about
+01:00:24   every study we have ever done since 2014, something that came out and inevitably
+01:00:30   was the closer we can get Orion to the moon,
+01:00:32   the more design margin we have, the more risk reduction, the more mission
+01:00:36   availability, and the more overall options become available to us.
+01:00:40   The team has been looking at this for months, and again,
+01:00:44   we quickly turned on the stretched Centaur,
+01:00:45   and we're in the final stages of making a decision on a kick stage as well.
+01:00:50   We're doing this by
+01:00:51   leveraging the absolute best that NASA and industry has to offer,
+01:00:56   and really leaning
+01:00:58   into hardware that exists in many instances.
+01:01:01   Here's a look at a couple of the images of Centaur.
+01:01:03   The first is a rendering of the extended Centaur with Orion in space.
+01:01:08   And as you can see, they're absolutely beautiful.
+01:01:11   And then the second is from some of our wind tunnel testing that's
+01:01:16   actually being conducted out at Ames.
+01:01:17   So so again, we put this into effect less than 60 days ago.
+01:01:22   They have already machined accurate models that are undergoing wind testing.
+01:01:26   So we can understand how this vehicle flies,
+01:01:28   how we need to change our guidance and navigation control.
+01:01:31   And just again rapidly moving to to get this ready.
+01:01:36   Overall, this increased TLI capability enables the SLS rocket to deliver
+01:01:40   NASA's Orion spacecraft to lunar orbit more effectively.
+01:01:43   It provides greater flexibility,
+01:01:44   more performance, and no rocket guy has ever said I want less performance.
+01:01:48   So so with the stretch center stage, we also will be able to get increased
+01:01:52   loiter duration times for our landers, which is really about
+01:01:55   increasing our opportunities for mission availability.
+01:01:59   You know, our lunar windows are short.
+01:02:01   We need to be able to have as many opportunities as possible
+01:02:04   to ensure that we can achieve the mission successfully.
+01:02:09   This also supports broader national space policy objectives, maintain strong demand
+01:02:13   among Vulcan customers, and it creates dual use value beyond the Artemis program.
+01:02:18   So let's see what makes Stretch Centaur different from the US
+01:02:21   and other development activities that have taken longer.
+01:02:23   So first and foremost, this is a production line that is in service.
+01:02:27   It is already humming. They are pumping out vehicles.
+01:02:29   We are leveraging known capabilities.
+01:02:31   But I would also say NASA is not sitting back and just saying
+01:02:34   let's deliver it.
+01:02:35   We are embedding NASA people at the production facility.
+01:02:39   We are using our test facilities to help move this along quickly.
+01:02:43   We've put in materials welding experts from across the agency on the floor
+01:02:48   making things happen.
+01:02:49   The team is already well underway and having our weld schedules ready.
+01:02:52   They have material in hand or in work and moving
+01:02:56   with a great sense of purpose associated with the space race.
+01:03:00   The sortie suit configuration in the stretch center, just two of the efforts
+01:03:03   that we are doing to accelerate our return to the moon,
+01:03:06   that I think are really important for everyone to know
+01:03:08   because they're going to be very visible, but we're doing it across the board.
+01:03:11   This chart gives you an idea of where we are with some of those efforts.
+01:03:15   So again, I don't need you to necessarily read this.
+01:03:19   What what I, what I will say kind of across the board is we're looking
+01:03:22   at some of the key 2026 accomplishments
+01:03:25   on sortie suit, on Centaur, mobile launcher and SLS.
+01:03:29   What we are instituting across the board in both these
+01:03:32   and in the charts that follow are spiral developments.
+01:03:36   We are putting key people in charge.
+01:03:38   We're giving them the authority, but then we're holding them to regular deliveries.
+01:03:43   Build, build a little, iterate, build, iterate
+01:03:46   to where we get to where we're going very quickly.
+01:03:49   And what I will say is in terms of hardware
+01:03:52   development, in terms of what we're seeing,
+01:03:53   the teams are really stepping up in performance.
+01:03:56   The sortie suit. I think if you go to the next slide,
+01:04:00   the sortie suit.
+01:04:01   So this is SLS and mobile launcher modification.
+01:04:03   So kind of what what this shows you is from our SLS hardware perspective,
+01:04:08   every single quarter, we have hardware being built and delivered
+01:04:11   from across the board.
+01:04:14   So from our boosters to the core stage
+01:04:17   to our spacecraft adapters,
+01:04:19   we have deliveries on every single month, similar for the mobile launcher.
+01:04:24   For the sortie suit,
+01:04:25   what you're going to see is by the end of this year
+01:04:27   will already have our pressure garment built and delivered, and then we're going
+01:04:31   directly into our life support systems directly thereafter.
+01:04:34   And so the team has set an ambitious schedule.
+01:04:38   They are a blended team between axiom and NASA.
+01:04:41   And and we're actually kind of sequestering them
+01:04:43   and some of the axiom facilities and really seeing a lot of progress.
+01:04:48   By instituting some of these initiatives, we are preserving options.
+01:04:51   We shrink in readiness and increase flexibility for our early missions.
+01:04:54   The technologies we are developing are complex.
+01:04:57   Things are going to change.
+01:04:58   We are going to need to be able to adapt as those things change.
+01:05:02   If we want to beat China to the moon, if we want to build out our moon base,
+01:05:06   and if we want margin to evolve, Artemis is going to drive.
+01:05:09   There is no question about that. We are changing our time.
+01:05:11   We are not changing our timelines. We're changing how we do things.
+01:05:14   We're leaning into our best and brightest.
+01:05:16   We're giving them ownership, and we're simplifying overly complex
+01:05:19   requirements and establishing approaches that will help us achieve our goals.
+01:05:25   All right, I'm almost home, I promise.
+01:05:27   Stay with me.
+01:05:29   I'm going to I'm going to jump into the Artemis four concepts of operations
+01:05:32   just to to give you kind of a feel for exactly what we're undertaking here.
+01:05:36   As part of our risk reduction efforts, we work closely with both Space and Blue
+01:05:40   Origin, starting late last year to propose accelerated concepts of operations.
+01:05:45   This is to really prioritize our lunar landings in 2028.
+01:05:48   Very similar story with our initial lunar
+01:05:50   landing concepts is what I was just talking about
+01:05:52   on the sortie suit and center.
+01:05:54   And so we are looking to simplify, remove difficult requirements.
+01:05:58   We've been we've been already removing
+01:06:01   what we call the NRHP orbit for docking with Orion,
+01:06:04   which is a costly orbit that requires quite a bit from a propellant perspective.
+01:06:09   And by removing that requirement on our lander partners and giving them
+01:06:12   some additional options, we can increase our mission availability
+01:06:15   as well as our our, you know, reduce the number of launches required for space.
+01:06:20   And this graphic here, we showed the full concept
+01:06:23   of operations for an accelerated lunar landing mission.
+01:06:26   Then I'm going to walk you through here briefly.
+01:06:29   The Starship propellant aggregation still takes place in lower orbit
+01:06:33   before the crew launch in Orion on SLS, allowing
+01:06:36   for additional refueling and flexibility and crew launch timing.
+01:06:39   This accelerated approach has a Starship lander docking with Orion
+01:06:42   and what is now a high Earth orbit before performing the lunar injection
+01:06:46   burn are what we call kind of a push of Orion to lowland orbit.
+01:06:50   So that is, instead of meeting up around the moon,
+01:06:51   we're going to actually use the starship to push us out there.
+01:06:54   Our teams found that if we modified Orion to be able to be pushed,
+01:06:58   we could drastically simplify the number of launches
+01:07:00   and really improve the probability of success of the mission.
+01:07:03   Those models on Orion have already been greenlit.
+01:07:06   They're well underway, the design is complete,
+01:07:08   and the fabrication is in process. Right now.
+01:07:10   Already on the European service module.
+01:07:13   You can see in this next slide some of the upcoming milestones
+01:07:15   that we have on this mission.
+01:07:19   Just because there were so many different milestones were heavily
+01:07:22   focused on the next year, but it is absolutely jam packed.
+01:07:26   It's one milestone after another as Starship ramps up flight rate, perfects
+01:07:29   reusability, brings on additional launch pads, and conducts our aggregation demo.
+01:07:34   Just like with Falcon nine, every flight of Starship teaches us about the system.
+01:07:38   It increases reliability and confidence and gets us closer to the moon.
+01:07:42   The crew cabin build that you saw in the earlier video is well underway.
+01:07:45   I have laid eyes on it and how it is coming together.
+01:07:47   I will tell you,
+01:07:48   I would be much more excited to stay in this vehicle
+01:07:51   than an Apollo style mission for our crews.
+01:07:53   It's going to be really, really awesome.
+01:07:55   The team is targeting
+01:07:56   the first uncrewed demo mission to the lunar surface at the end of 2027,
+01:08:00   and and then from there, we're looking at the back half of 2028
+01:08:04   for our first lunar landing on Blue Origin, which is we're going
+01:08:09   to go to the next graphic to talk about their accelerated mission concept.
+01:08:12   Blue plans to transfer blue plan to use three Mach one transfer vehicles
+01:08:17   are similar to Mark one like vehicles as tugboat style transfer vehicles.
+01:08:21   To take the Mark two crew lander to lunar orbit, blue will meet up with Orion
+01:08:25   to receive the crew and what we call a special elliptical polar lunar orbit.
+01:08:30   So easier than NRO, but it still allows access to the South Pole landing sites.
+01:08:36   We did this because we could get closer to the surface, requiring
+01:08:38   less tanker type launches, less transfer stages.
+01:08:41   Blue would first individually launch these three Mach one like vehicles.
+01:08:45   Our transfer stages
+01:08:46   before the launch of the Mark two lander aggregating in lower orbit.
+01:08:50   Then two of the transfer stages will boost the Mach two and remaining
+01:08:53   transfer stage to the elliptical Earth orbit.
+01:08:55   That remaining transfer stage will then fire the lunar injection
+01:08:58   burn to take itself in the Mark two to an elliptical polar orbit.
+01:09:01   SLS would then launch Orion and its crew.
+01:09:03   The Blues lander and Orion would meet up, and that electrical polar orbit
+01:09:07   before the remaining transfer stage
+01:09:08   would bring the crude Mach two to a low lunar orbit.
+01:09:12   The Mach two will take over from there, performing the landing and short surface
+01:09:15   stay, ultimately launching the crew back to Orion for the trip back to Earth.
+01:09:19   Blue origin already has a tremendous amount of hardware in production
+01:09:23   and testing for initial crewed landing mission.
+01:09:26   If you go to the next graphic kind of gives you a similar
+01:09:30   feel on the Blue Origin side of just what's coming up.
+01:09:33   As we mentioned, New Glenn's return to flight is on the horizon.
+01:09:36   And then in early 2027, blue plans to bring up their vertical integration
+01:09:40   facility for its upgraded New Glenn rocket that is the version of the New Glenn,
+01:09:45   or the Nine by Four, which will serve as the launch vehicle
+01:09:47   for the Mach two crewed lander in supporting stages next year.
+01:09:50   We will also see the first launch of the uncrewed Mach one cargo lander.
+01:09:53   And so you saw some of those images in the earlier video.
+01:09:56   But every single one of these
+01:09:57   Mach one missions is using many of the similar systems,
+01:10:00   similar engines, reaction control, and they're going to give us valuable test
+01:10:05   and information to reduce our risk for our lunar landing.
+01:10:08   Outside Cleveland, NASA Glenn teams are preparing at the Armstrong Test Facility
+01:10:12   for a three engine B seven test campaign that was also shown quickly in the video.
+01:10:16   But this is really going to tell us
+01:10:17   how three of those engines can operate together.
+01:10:19   And moving quite along on that.
+01:10:22   After the Artemis three mission, we expect to see the first demonstration
+01:10:25   of the transfer stages and Mach two aggregation
+01:10:27   as part of the uncrewed demo mission.
+01:10:29   The uncrewed demonstrations for us are going to provide
+01:10:31   critical operations to reduce risk for our initial surface mission.
+01:10:35   It's going to allow us to learn how do these, you know, how do we start
+01:10:39   and stop cryogenic engines on the moon rather than hypergolic?
+01:10:43   We're going to understand
+01:10:44   kind of the conditions of the regolith at the South Pole,
+01:10:47   plume conditions and surface interaction, thermal performance of the landers.
+01:10:50   And and really is going to be a critical stepping stone to the eventual
+01:10:54   lunar landing.
+01:10:56   If all goes according to plan, we will also have a lunar terrain vehicle
+01:10:58   on the lunar surface.
+01:10:59   By the time the first Artemis astronauts arrive near the South Pole,
+01:11:02   giving us additional options as the moon base begins to take shape,
+01:11:06   NASA and we intend to wait as long as possible to make a decision
+01:11:09   about which provider is ultimately going
+01:11:11   to provide the first American astronauts back to the moon in 2028.
+01:11:15   And so this is, again, really trying to go along with them
+01:11:17   in the development cycle.
+01:11:19   And we have dedicated teams working hand in hand with both providers
+01:11:22   marching along the way, doing everything we can to accelerate
+01:11:26   regardless of who goes first.
+01:11:27   Both providers are planning for lunar landing missions in 2028.
+01:11:31   Our work doesn't stop when we return astronauts
+01:11:33   to the lunar surface for the future of our American prosperity.
+01:11:36   Leadership. Inspiration.
+01:11:37   We intend to build a moon base to where we can learn, live, and work there,
+01:11:41   all to give us the skill sets we need to go further.
+01:11:45   All right. Last couple a bit. Just closing.
+01:11:47   I hope you guys recognize and see what I see in this team.
+01:11:51   They are fighting for every hour, they are fighting for every day.
+01:11:53   And they have embraced this mission
+01:11:54   and excited about the increased launch cadence I know I am.
+01:11:58   We finalized modifying our contracts with the human landing system providers,
+01:12:03   and we have moved at a pace I have not seen since ignition,
+01:12:07   which to me is just awesome.
+01:12:09   We're using our our resources.
+01:12:10   We're uncovering many of our people to go out there,
+01:12:13   get things done, and solve problems in a way that we hadn't before.
+01:12:17   This is an incredibly difficult challenge, but I know if there is
+01:12:21   any team that can do it, it is the one that we have for Artemis,
+01:12:25   and we're working with our partners to bring every ounce of expertise,
+01:12:28   every ounce of industry all to bear to accomplish the near impossible.
+01:12:31   So with that, thank you for for your time.
+01:12:34   Thank you for listening.
+01:12:35   And thank you to our team that's out there doing amazing work.
+01:12:39   Thank you.
+01:12:40   We'll now
+01:12:40   move into questions from the media because I'm sure you have a lot of them.
+01:12:44   We will.
+01:12:45   We'll begin with questions from the room. For those joining us
+01:12:47   by phone, please press star one to enter the question queue.
+01:12:50   And for those here in the room, please raise your hand and wait for a microphone
+01:12:53   to come to you to help us get to as many questions as possible,
+01:12:57   please limit yourself to one question at a time and let us know which of your
+01:13:01   which of our participants you would like to answer.
+01:13:03   We'll begin in the back right corner in the white.
+01:13:08   Thanks.
+01:13:08   Bill Harwood, CBS news.
+01:13:10   For Jeremy, I guess, you know,
+01:13:11   when Apollo went to the moon, one of the strong points,
+01:13:14   I guess, that they tested on Apollo ten was they went down, separated.
+01:13:18   You tested what amounted to an abort system
+01:13:20   or way to get out of a landing if things weren't going right.
+01:13:23   Is there any such capability with either of these landers
+01:13:26   that once you commit to landing, something goes wrong?
+01:13:29   Can you get out of it,
+01:13:30   or are you committed to the mission from that point forward?
+01:13:33   Thanks. You want to go ahead?
+01:13:36   You want to go?
+01:13:37   Yeah.
+01:13:37   So, so both the landers are actually going to have an abort capability,
+01:13:42   and we're going to learn about
+01:13:43   a lot of that, especially with our uncrewed demonstrations.
+01:13:46   We're doing ground testing, we're doing validation testing,
+01:13:49   engine testing and things like that.
+01:13:50   But we will absolutely have an abort capability as we go to land.
+01:13:58   Well let's see.
+01:13:59   So I mean,
+01:14:00   I don't know if you have some thoughts, but but I mean essentially it's not like a
+01:14:03   I mean, we have engines that are fully firing.
+01:14:06   Right. And so you would basically ramp them down as you're going to land.
+01:14:09   And then in certain abort
+01:14:10   sequences, you would ramp up back the fuel and you just change where you're going.
+01:14:14   So they didn't have they didn't have uncrewed capabilities.
+01:14:17   Start the machines. Right.
+01:14:18   So we're just going to use the crude flights to to bang away at Raptor Restart.
+01:14:22   And those things we're going to need to do it.
+01:14:24   Yeah. Next question.
+01:14:26   Front row in the red
+01:14:28   Marsha associated press.
+01:14:30   You've done a lot of realignment here
+01:14:32   with the hardware and with the flight profile.
+01:14:34   But I'm wondering there's been some calls lately to change the location
+01:14:38   of the moon base, maybe even Artemis four away from the south polar region.
+01:14:43   Is that under debate?
+01:14:44   Is that under consideration?
+01:14:47   And if not, why not?
+01:14:52   I mean, I think, Marsha, we're always going to debate it.
+01:14:56   I mean, part of the moon based approach has been recognizing that
+01:14:59   we don't really understand the environment, and we have overhead
+01:15:02   remote sensing in those assets where we know
+01:15:04   kind of at those resolutions, what's there.
+01:15:07   But, you know, we've only taken a few witnesses in the last year
+01:15:11   or so in terms of what that environment looks like, the thermal environment,
+01:15:13   multipath and the regular down there is very interesting.
+01:15:17   And so the approach that the moon base program is taking is, hey, let's start.
+01:15:20   Let's just start getting down there flying sensors.
+01:15:22   We're going to come up with common sensor packages
+01:15:24   that are going to ride along the first few moon base missions.
+01:15:26   This is the, you know, kind of learn phase of the program.
+01:15:29   And I think based on that, we'll be able to tell, you know,
+01:15:32   what looks great from an overhead perspective
+01:15:35   might not be great from the thermal perspective given the local relief.
+01:15:38   And so that's kind of really critical.
+01:15:40   So we're going to make sure we entertain the a wide swath of possibility.
+01:15:43   But we need data.
+01:15:45   So we didn't get that first.
+01:15:46   Yeah I think giving like the appreciation for the sheer quantity of moon
+01:15:50   based landings that are going to take place
+01:15:52   in advance of crude landings and what we stand to learn from that.
+01:15:55   I mean, we have one, you know, the Lunar Reconnaissance Orbiter went up
+01:15:58   and I think in 2009, we're going to be having so many additional assets in the
+01:16:02   in cislunar environment, you know, really in the next two years,
+01:16:06   not to mention every one of the landers and rovers going
+01:16:08   down, we're going to plume surface interaction cameras, HD cameras on that.
+01:16:12   We're going to get a really good understanding of the environment.
+01:16:14   And as you've learned today,
+01:16:15   every time
+01:16:16   Mach one makes its way to the lunar surface, part of the moon base build out,
+01:16:19   that is a lot of critical data that carries over to the Mach two,
+01:16:22   considering that's going to be essentially
+01:16:24   the transfer stages used to push the the crew vehicle to it.
+01:16:27   So while I think there's been some papers that have come out recently about ideal
+01:16:31   exploration zones outside of the,
+01:16:34   you know, the lunar south pole, I don't think any of them disputed
+01:16:37   the fact that the lunar south pole is probably the most advantageous area
+01:16:40   we can go to, short of what I think would be very cool
+01:16:43   at some point in the future is maybe almost like the
+01:16:45   the historical significance of revisiting an Apollo landing site, but lunar south
+01:16:49   pole is the most desirable area. It's where we're going to build the moon base.
+01:16:52   It's what we're tracking to right now for the Artemis program.
+01:16:57   Yes. Next question.
+01:17:00   Second row in the suit.
+01:17:03   Hi. Thank you, George, and thank you all for your time.
+01:17:05   Will Robinson Smith with Spaceflight Now question to Jeremy.
+01:17:09   We heard yesterday during the a panel discussion that the
+01:17:13   latest estimate for the number of flights for fueling for Starship
+01:17:16   was going to be around the order of 22.
+01:17:18   That was pretty quickly refuted by Elon Musk on social
+01:17:21   media, saying it's closer to 6 to 8.
+01:17:24   Where? Which end is closer?
+01:17:26   Based on the the data that you have right now, are we looking at higher
+01:17:30   double digits, higher single digits somewhere in the middle?
+01:17:33   I know it's still influxes.
+01:17:35   You know we're waiting for the transfer demo. Thanks.
+01:17:37   So so we were definitely not tracking as high as 22.
+01:17:41   Unless, you know your transfer efficiency and performance wasn't the same.
+01:17:45   So I would say Elon's answer of 6 to 8
+01:17:47   is is probably more again, what SpaceX is planning to.
+01:17:50   What I will tell you is our propellant transfer demo is really going to be
+01:17:54   probably the best,
+01:17:57   method.
+01:17:57   We have to really figure out exactly how many we're going to need, right.
+01:18:01   So it's going to be a number of different factors in terms of
+01:18:04   what is your transfer efficiency.
+01:18:05   Are you losing 5% and losing 10%?
+01:18:07   And then especially as they start to get the capabilities of that V3
+01:18:12   vehicle up, it will really make a big difference.
+01:18:14   But by all accounts, space as late as estimate is that 6 to 8 from Milan.
+01:18:20   I mean, just to layer on to that, right. We are.
+01:18:22   I mean, they're still very early on in development program.
+01:18:25   I mean, right now, their target performance from a flight 14 versus
+01:18:28   where they ultimately hope to achieve a V3 two years from now is very different.
+01:18:33   And that should that be concerning, if there were a handful
+01:18:37   of additional flights from now until when we target landing on the moon, of course.
+01:18:40   But you're talking about them aspiring to get up to potentially a weekly
+01:18:45   launch cadence, I think I mean total between Texas,
+01:18:48   what they're endeavoring to build in in Louisiana and here at KSC,
+01:18:53   1415, you know, launch pads that are going to be operational.
+01:18:56   You saw that
+01:18:57   from some of the video footage of what their their gigabit looks like here
+01:19:00   in the production capacities and Starship.
+01:19:02   They're not doing this to work with a,
+01:19:04   you know, a handful of hardware here, but to to get into a near weekly cadence.
+01:19:08   So from our perspective of six 6 to 8 is kind of the ultimate potential end
+01:19:12   state for this vehicle. Fantastic.
+01:19:13   I mean, even, you know, they even get additional efficiencies
+01:19:17   and performance out of Merlin here however many years later thereafter.
+01:19:21   But I suspect we will all be able to follow along going into 27
+01:19:25   on potentially like a near weekly, maybe biweekly, and then getting weekly
+01:19:28   as the progress they're making to get to the ultimate target tonnage to Leo.
+01:19:31   And that that is going to drive a lot of the
+01:19:34   the ultimate number of tanking or depot stops before going to the moon.
+01:19:38   Our next question will come from over the phone
+01:19:40   from Joey Roulette with Reuters.
+01:19:44   Just a follow up,
+01:19:45   Jeremy, you had mentioned transfer efficiency at this point.
+01:19:49   What kind of transfer efficiency in the
+01:19:51   transfer process do you guys expect if you can break that down anyway?
+01:19:54   Anyway?
+01:19:56   And then for Jared and it has kind of delivered
+01:19:59   almost $3.2 billion to space in the past six years for the HLS work.
+01:20:04   Can you say what what exactly that has gone to like
+01:20:08   what areas the most has that funded?
+01:20:11   Especially considering you guys think they're still early on in the program.
+01:20:16   Thanks.
+01:20:18   Let's see.
+01:20:18   So for the first question, in terms of transfer efficiency, what what
+01:20:22   this initial demo is going to prove to us is how much propellant
+01:20:25   do you have to keep in the tanker versus the depot, and how much can you get out.
+01:20:29   That's going to be part of it.
+01:20:30   And then also kind of the boil off rates along those lines.
+01:20:33   And so kind of in early estimates, you know, kind of on
+01:20:36   the conservative side, it could be between 5 and 10% in terms of loss.
+01:20:41   But what we will tell you
+01:20:42   is a lot of the engineering teams think that they can do a lot better over time.
+01:20:45   This is going to be iterative technology.
+01:20:48   They're going to improve their processes by which doing so, things like that.
+01:20:52   But all of those end up when you're talking about thousands and thousands
+01:20:56   of pounds of propellant, you know, end up playing
+01:21:00   a big factor in terms of how many launches you need in terms of the overall loss.
+01:21:05   Yeah, I mean, just in terms of the dollars and cents that are spent on this.
+01:21:08   By the way, just to clarify my remarks of being early on
+01:21:10   and developing, obviously, they've been putting money into these
+01:21:12   into Starship capabilities for a while.
+01:21:14   And what I'm referring to is kind of early in terms of,
+01:21:17   you know, getting the flight data needed to optimize
+01:21:20   the spacecraft to get to their target tonnage to Leo,
+01:21:24   which again, if you with with the schedule potentially biweekly
+01:21:28   trending to weekly in 2027, we should be seeing a dramatic increase
+01:21:31   in flight cadence in terms of the dollars that have been committed to
+01:21:35   to, to space, obviously milestone driven within the HLS contract.
+01:21:40   But just to frame it this way,
+01:21:41   I mean,
+01:21:41   I think this is an organization
+01:21:43   that just raised $100 billion in their in their IPO.
+01:21:46   So if if that's the critical enabling capability,
+01:21:50   which is Starship for all they hope to aspire,
+01:21:52   the taxpayers are essentially going to be funding
+01:21:54   about about 3.5% or so of it, which I'd say we're getting pretty
+01:21:58   considerable value for something beyond just putting astronauts
+01:22:01   on the lunar surface or helping build the moon base
+01:22:03   for everything it can do for us in, in, in Leo and beyond.
+01:22:07   If I recall, I think they spent about a billion
+01:22:09   on Starship development just in the last quarter alone.
+01:22:12   This is something that's very advantageous for taxpayers,
+01:22:15   and I'd say the same story is certainly applicable to Blue Origin.
+01:22:17   I think,
+01:22:18   I think Jeff Bezos recently came out and described
+01:22:21   how much capital they've invested in their, in
+01:22:24   their commercial spaceflight capabilities, which certainly, well, well in excess
+01:22:29   of the milestones that have paid under their HLS contract.
+01:22:32   And that's a that's a model that as taxpayers, we should all be very supportive of.
+01:22:38   Next question will come from over the phones
+01:22:39   from Marcia Smith with Space Policy online.com.
+01:22:44   Thanks so much for taking my question.
+01:22:46   It's to Jared Eisenman.
+01:22:48   You've talked a lot about the history of the Apollo program in Germany as well,
+01:22:54   but I haven't heard you talk much about what you learned from the Apollo one fire.
+01:22:58   Could you talk a little bit
+01:22:59   about what you took away from that and what you thought the fundamental
+01:23:04   problems were that led to the Apollo fire and what you need to be looking out
+01:23:08   for as you're moving forward with this return of the moon?
+01:23:12   Yeah.
+01:23:13   I mean, I think it's extremely important that we always understand the risks
+01:23:17   we are taking.
+01:23:18   Clearly, there was risk on the pad.
+01:23:21   You know, at that point on a test that was no intention
+01:23:23   of going into space, but, you know, it was certainly well investigated.
+01:23:27   Those certainly
+01:23:29   well investigated, communicated, those lessons were learned and carried on.
+01:23:32   I mean, it's an area right now that we spend an awful lot of time.
+01:23:35   And, you know, we we have an hour or so to talk in front of you.
+01:23:38   But if you want to know the discussions that go on on the flammability testing
+01:23:42   or the exploration atmosphere testing that's underway, we actually just wrapped
+01:23:47   up, I want to say, another human spaceflight program test,
+01:23:51   the Johnson Space Center on Exploration Atmosphere
+01:23:53   so that we can dinitrogen our astronauts before they walk on the moon,
+01:23:57   but do so in a way that doesn't create a highly flammable environment.
+01:24:01   So if we want to go specific to, you know, the matters of Apollo one,
+01:24:05   those lessons have been captured and well understood around the agency,
+01:24:08   but it's not lost on us. The risk exists far beyond that.
+01:24:11   And it's,
+01:24:11   you know,
+01:24:12   it's why we have flight readiness for why we have preflight readiness
+01:24:15   reviews that go into it. It's why we discuss things.
+01:24:17   But the those type of consequences that can happen.
+01:24:21   Extremely dangerous work of human exploration shouldn't be confused
+01:24:25   with things like moving with urgency or purpose, you know, to get to your outcome.
+01:24:30   As I said in my remarks before, you know, the idea of taking longer, costing more,
+01:24:35   and flying less, somehow leading to better or safer outcomes, I think is a
+01:24:39   is a misunderstanding that's been left uncorrected for far too long.
+01:24:42   I don't know if you want to learn. Yeah.
+01:24:44   I mean, I think the intent of the question is that, you know,
+01:24:47   if we're going fast is how does it mean we're we're being safe.
+01:24:50   And what I would tell you is, and,
+01:24:52   you know, we talk about this a lot, but speed and rigor are not the same dial.
+01:24:56   They're just not we can dial them separately.
+01:24:59   And we just because we go fast doesn't mean we're not doing the right things.
+01:25:02   In fact, the way we're going, fast, as you heard Jeremy say, is to remove things
+01:25:06   that were unnecessary, that were redundant in terms of our testing capability.
+01:25:09   And when you go fast, you develop higher quality workmanship.
+01:25:13   Reliability goes up.
+01:25:15   Our data and our understanding of the data actually gets better.
+01:25:18   Now that doesn't that doesn't I'm not neglecting the lessons of history
+01:25:21   from the standpoint of, you know, schedule pressure being a driving factor.
+01:25:26   But schedule pressure then devolves into, you know, make
+01:25:30   making the teams make mistakes because they're not thinking about
+01:25:33   the implications of what that pressure means.
+01:25:34   And I would tell you, the environment that we've set up
+01:25:36   where we still have the descent processes and the technical authority
+01:25:39   surveillance that we that we've learned that come from Apollo, from Challenger
+01:25:43   to Columbia, those processes are all in place,
+01:25:46   all of the organizational controls are all in place.
+01:25:48   And so all of those things we continue to do.
+01:25:50   And so I don't think that we have to make the claim that,
+01:25:54   you know, urgency, urgency can mean a test that takes ten minutes, right?
+01:25:59   If you're going to do that test, do that test.
+01:26:00   Urgency doesn't mean just because we have in the past,
+01:26:06   you know,
+01:26:06   just convinced ourselves that same test requires a year of a diligence
+01:26:10   building campaign and assurance campaign, that those aren't the same things either.
+01:26:14   We have to make smart choices. We have to take risks where we can.
+01:26:17   It is inherently risky.
+01:26:18   But I would tell you, the lessons of our history
+01:26:19   are well encoded in the way that we're performing here.
+01:26:23   Next question will come from over the phone from Eric Berger
+01:26:26   with Rs Technica. Hi.
+01:26:29   Thanks very much for doing this. A question for Jared.
+01:26:31   I think you said the problem of getting to Orion to low lunar
+01:26:36   orbit was, quote, left unaddressed for far too long.
+01:26:40   So maybe you could talk a little bit about why that was and how NASA's,
+01:26:43   you know, addressing the problem.
+01:26:44   I know Jeremy addressed it a little bit
+01:26:46   and then just maybe a little bit more about how this enables a lunar landing
+01:26:50   or speeds up or keeps you to a 2028 timeline.
+01:26:54   Thanks.
+01:26:56   Yeah, sure.
+01:26:57   I mean, I mean, there wasn't anything in the
+01:26:59   I mean, I guess you'd potentially have to go back to constellation
+01:27:02   where it was intended to drop off Orion in low lunar orbit.
+01:27:06   So there's obviously inherent performance issues with getting Orion there.
+01:27:10   Now, even the exploration upper stage, which might have been useful for,
+01:27:14   you know, co-managed payload to, you know, to the moon for building out
+01:27:19   a gateway did not help you get Orion into low lunar orbit.
+01:27:22   So that was unaddressed for a period of time.
+01:27:25   The way it was addressed was, well, let's shift that burden
+01:27:28   onto the landers themselves.
+01:27:31   Now, here we are with, you know, 27 some odd months
+01:27:34   to go looking at what we can do within the agency.
+01:27:37   But we're also, as I said, always listening to the data,
+01:27:39   looking at what's happening around us, what progress is our, our,
+01:27:42   our landing partners making, where are they struggling?
+01:27:44   What can we do to be helpful?
+01:27:47   You know, in that regard, because there are direct benefits.
+01:27:50   You saw two different concepts, but every one of their lives gets easier
+01:27:54   if we can get Orion closer to the moon substantially.
+01:27:57   Certainly helps out Blue Origin on their side.
+01:28:00   So we could choose
+01:28:02   to continue on our track and say, maybe they'll show up
+01:28:05   and meet our timelines or not.
+01:28:06   Or we can say, well, let's start turning those those knobs and do so.
+01:28:09   So meaning it was not part of any of the recent history,
+01:28:12   as far as I know, unless going all the way back
+01:28:14   to maybe the early constellation concepts to get Orion close to the moon,
+01:28:18   but we have the time to be able to do so, to do so now,
+01:28:23   I don't know anything you want to.
+01:28:25   Well, you know, I would just say, right, when we look across
+01:28:28   all of those big risks, one of them is if our landers
+01:28:32   and some of these accelerated concepts
+01:28:33   could only do 30 days and in an EPO mission.
+01:28:36   Right.
+01:28:37   Well, if I can get us to low lunar orbit, we can extend
+01:28:40   that by three times or more.
+01:28:43   And so really what it does is it just we're looking at what are those
+01:28:46   major risk points, what smart investments can we make
+01:28:49   now that gives us options and flexibility.
+01:28:53   Because one thing we know we're going to
+01:28:54   learn is a lot over the next year as we get into these uncrewed demos,
+01:28:58   as we put mark ones on the moon as we get into space test flights.
+01:29:02   And so again, all of this gives us some optionality as we learn to adapt.
+01:29:08   Yeah.
+01:29:08   And at some point you you do have to do something right.
+01:29:11   So I was very clear earlier, look at the as the shuttle
+01:29:14   program was reaching its conclusion, it was imperative to maintain capability.
+01:29:17   Right.
+01:29:18   And we leveraged a lot of the,
+01:29:19   a lot of the manufacturers that were already producing capability
+01:29:22   and assembled it into a program that maybe got, you know, some minor
+01:29:26   tweaks over time is different administrations came in.
+01:29:29   But if you zoom out on a whole,
+01:29:31   looking at it for as glorious as it is and a great mission that it undertook
+01:29:34   with Artemis two, there are certain like it does not trade
+01:29:37   well from an efficiency or performance perspective relative to to Saturn V,
+01:29:42   there are
+01:29:42   things that are shortcomings in it, so we can
+01:29:44   continue to allow it to perpetuate, or we can make use of the time,
+01:29:48   the resources, the machine shops that exist across all of our centers.
+01:29:52   What can we do ourselves?
+01:29:54   What can we do as builders to take on the tough problems, to shift
+01:29:58   some of that in near impossible burden back to the agency
+01:30:01   that's being counted on to do so, and give our landers
+01:30:04   the highest probability for success in 28.
+01:30:06   And that's what we're doing.
+01:30:07   People got heavy over, you know, various architectural
+01:30:11   changes.
+01:30:12   It was always kind of in the plan to go to low lunar.
+01:30:15   But you know, to the previous question,
+01:30:18   the safest place to go is low lunar too, because our margins,
+01:30:20   our system margins are actually way higher order for us to recover that orbit.
+01:30:23   So we're just trying to push, as we said, everything we can, every knob
+01:30:26   we can turn on, the transfer stages, potentially an additional stage.
+01:30:30   Just everything we do helps because now we know to get off the surface, you're
+01:30:34   running the rocket equation and reverse, and you want to make sure that, you know,
+01:30:37   you give them as much chance.
+01:30:38   And if they have the performance they have, they won't be required.
+01:30:40   But it doesn't matter because that gives us more system margin to do other things.
+01:30:44   Next question will come from in the room.
+01:30:47   Do front row in the black.
+01:30:54   One month ago Nasdaq
+01:30:56   make a discovery about one asteroid,
+01:31:00   reach the moon and create a new character.
+01:31:03   So we're going back to the moon in 2028.
+01:31:07   So what's the plan for NASA for something like that or what?
+01:31:11   The concern the increase.
+01:31:14   So that's a question for you, Mr.
+01:31:17   Isaac.
+01:31:17   Well, I mean, it starts fortunately that's a once in a century type of an event.
+01:31:23   So we're fortunate in that regard.
+01:31:25   But there are much smaller meteor strikes that will happen on the lunar surface
+01:31:29   with greater frequency.
+01:31:31   We got some additional data from that from the great crew of Artemis two
+01:31:34   and some of the observations they relayed back during during their mission.
+01:31:37   So we are giving a lot of thought to that for the moon base.
+01:31:41   So we are these are short duration initial Artemis stays
+01:31:44   that are going to be on the lunar surface when you start talking about,
+01:31:47   you know, Artemis for Artemis five.
+01:31:48   But in parallel, we are building a moon base.
+01:31:50   And this is why we're not building one rover for the moon.
+01:31:54   We're building lots of rovers, and we're going to learn
+01:31:56   and we're going to gradually scale capabilities, because I guarantee
+01:31:58   you we're going to need surface improvement.
+01:32:00   It's not it's why we're not locking in the design for habitation modules today.
+01:32:04   Right. We're doing our science is survival.
+01:32:06   Lots of uncrewed robotic landers, lots of demos.
+01:32:08   See what we like to build up to it.
+01:32:09   Because yes, there are going to be environmental factors.
+01:32:12   We're going to need to need to consider that could be hazardous
+01:32:15   and be able to address them.
+01:32:17   And we will do it in a in a logical, iterative way to get to the right outcome.
+01:32:20   There
+01:32:22   will come from in the room
+01:32:23   in the back in yellow.
+01:32:32   Thank you so much for doing this.
+01:32:34   Megan Moriarty with wedge two.
+01:32:35   I just wanted a clarification on launch dates and timelines.
+01:32:39   So we previously heard that Artemis three
+01:32:42   was 90 days behind schedule, and now we're we're hearing summer again.
+01:32:46   I just wanted to ask about your confidence in a June 2027 date.
+01:32:50   Or are we looking more towards the end of summer or September?
+01:32:54   And then do you have a specific date for New Glenn relaunching?
+01:32:59   Yeah, I'll just I'll just comment on that.
+01:33:00   The 90 days broke into to schedule, and I don't know if I think Jeremy already
+01:33:04   relayed that in the coming months.
+01:33:06   Like, I think they've been very open about targeting the end of the year.
+01:33:09   And I also want to echo Jeremy's words, because I had a chance to go out and tour
+01:33:13   some of the pad rebuild.
+01:33:14   I mean, they are moving with purpose,
+01:33:16   like there is a fire in the Blue Origin team like we haven't ever seen before.
+01:33:19   And you hear that actually around the whole of government.
+01:33:22   So whether they hit December
+01:33:23   or they went up in January, they're breaking everyone's records.
+01:33:26   Like, I mean, in terms of or certainly, they're
+01:33:29   they're defying a lot of expectations
+01:33:32   now in terms of the in terms of the schedule for Artemis three,
+01:33:36   generally when I put together an email
+01:33:38   for 55000 people, the expectation is will probably be made public.
+01:33:42   And I think the way the workforce may have
+01:33:47   would interpret my words would probably be different than the general media.
+01:33:50   When you're talking about a mission that did not exist, you know,
+01:33:53   six months ago, earlier
+01:33:54   this year, where you have to assemble a lot of hardware in the time span
+01:33:57   between our Artemis one and two was a was several years
+01:34:00   to say, look, team, you're working extremely hard.
+01:34:03   And right now with all of the factors
+01:34:05   that have to come together with two different landers
+01:34:07   and all the hardware
+01:34:08   and testing we do were broken 90 days to schedule with opportunities to improve.
+01:34:11   That's a confidence inspiring message,
+01:34:13   and I would encourage the media to take the same.
+01:34:15   Now, does that mean we'll be able to fully pull in those 90 days?
+01:34:18   There's a lot of areas
+01:34:19   in what was disclosed from that memo that will get pulled in,
+01:34:22   and then there's going to be new ones that are going to pop up.
+01:34:24   And that's kind of the the nature of this, this line of work.
+01:34:28   But I would take that as a confidence inspiring message, as you should take
+01:34:32   from a lot of the the pictures and the videos that you're seeing here
+01:34:35   today for a mission that didn't exist not that long ago, that we're, we're
+01:34:38   we're moving with a with with real with real speed and purpose right now.
+01:34:43   Next question in the room
+01:34:44   will be from the back row in the white.
+01:34:50   I thank you for the Epoch Times.
+01:34:53   Thank you so much. Question for Jeremy.
+01:34:56   If both Landers are still in play for Artemis four,
+01:35:01   can you talk a bit about how you plan
+01:35:03   to get a space starship?
+01:35:07   Kind of caught up, should I say, it's a Blue Origin.
+01:35:11   You know, considering the suite of checkout on orbit checkouts
+01:35:14   that, Blue Origin will be able to get done during miss three as compared to, space.
+01:35:19   No, it's a it's a good question. Right.
+01:35:21   And so some of its teaching, our crews had to learn and operate.
+01:35:26   But what we did is we really did map out all of the major risk for lunar landing,
+01:35:31   all of the major tests that we need to go conduct.
+01:35:34   And so with with space, we're going to get a lot of flight test sort of reps.
+01:35:40   But then also on their uncrewed demo, just a whole series of test objectives.
+01:35:44   We also have kind of the prop aggregation.
+01:35:46   So the test campaign is different.
+01:35:49   But also some of the core competencies of the company is also different.
+01:35:53   Right.
+01:35:53   So they have a lot of experience with eclipse with Dragon.
+01:35:56   They have a lot of experience with Cruise and Dragon.
+01:35:58   And so they're transferring a lot of that into their current crew cabin build.
+01:36:03   But really what we're going to get is a series
+01:36:06   of flight tests, prop aggregation and then the uncrewed demo.
+01:36:09   And it does bias down the vast majority of the similar risk as we would
+01:36:14   for our, you know, with the Blue Origin, just kind of a different path.
+01:36:19   Next question will come from over the phones from Lauren Gresh
+01:36:22   with Bloomberg.
+01:36:25   Hi. Thank you so much.
+01:36:27   My question is for Jared.
+01:36:29   You recently spoke about SpaceX's plans to sunset Falcon
+01:36:32   nine and Dragon, which have become critical tools for NASA.
+01:36:36   So I'm wondering, is there any concern about SpaceX
+01:36:38   not following through with its obligations for Starship HLS
+01:36:42   now that the company is so focused on other massive projects?
+01:36:45   And what have they communicated to you about how they plan to juggle
+01:36:48   their HLS flight testing schedule with all of their other obligations
+01:36:52   for starships, such as launching Starlink's and orbital data centers?
+01:36:55   Thanks.
+01:36:57   Yeah.
+01:36:59   I mean, all of the,
+01:37:02   all of the public commentary, the company wide updates
+01:37:07   that I have seen coming out of space for really,
+01:37:11   you know, more than a year now since I'd say the approximately
+01:37:14   the summer of 2025 has been extremely focused on, on the moon.
+01:37:20   So I think if you kind of appreciating how space that space
+01:37:24   operates, of which, by the way,
+01:37:26   just general trends, right from where we were in 2025 to what we're seeing
+01:37:29   with the V3 performance right now to the pace of progress between launches,
+01:37:34   it is trending really well, but they look to solve their their greatest challenges.
+01:37:38   First, to Jeremy's point, they've been putting astronauts in,
+01:37:42   you know, to and from space many,
+01:37:44   many times now and doing it safely, keeping crew rated vehicles
+01:37:48   operational in space as they stay attached to the space station for a long time
+01:37:51   with short notice responses to put people back in those those vehicles.
+01:37:56   When we had our medical emergency earlier this year, or had to pull
+01:37:59   forward a mission when we when we sent up a crew, Levin's replacement,
+01:38:02   like they've demonstrated those muscles and they do all the time.
+01:38:05   What they're solving right now is, is the hardware design.
+01:38:09   It's reusability, their thermal protection system,
+01:38:12   bringing it back, the reliability of the propulsion system.
+01:38:15   That's step one.
+01:38:16   And along the way they can deploy satellites.
+01:38:18   Great.
+01:38:19   We want our partners to be as economically viable
+01:38:23   as they possibly can on something as demanding as, like a,
+01:38:26   you know, full and rapid reusable launch vehicle on that.
+01:38:29   No doubt, when they get to that progress point where they're feeling very good
+01:38:32   with those steps, then they move into prop transfer.
+01:38:35   If you can't sort out prop transfer, it didn't make sense to spend
+01:38:38   a lot of your best
+01:38:38   engineering resources on habitation modules for that, for that matter.
+01:38:41   So they're progressing in the order that we would expect
+01:38:44   have seen no indication that, you know, returning astronauts to the moon
+01:38:48   and building a moon base isn't one of their greatest priorities.
+01:38:50   In fact, I think they've incorporated most of the recent hype videos of late.
+01:38:54   So thankful for their efforts and following along closely.
+01:38:58   Next question will come from over the phones from Jeff
+01:39:00   Foust with SpaceX news.
+01:39:03   Good afternoon.
+01:39:04   Follow up on an earlier question on the Artemis three schedule.
+01:39:07   What is breaking the schedule by 90 days so far?
+01:39:10   What is on the critical path to launch, and what is NASA
+01:39:14   doing with its partners to try and bring in that schedule
+01:39:17   and bring it back to put put it back on schedule.
+01:39:20   Thank you.
+01:39:23   Yeah.
+01:39:23   All right.
+01:39:24   So right now it's supply chain for
+01:39:27   the lunar builds that are really kind of driving it.
+01:39:30   And so kind of what you've seen in terms of the broader industrial
+01:39:34   supply base right now is you have a number of components that,
+01:39:38   you know, might get out classed for certain w,
+01:39:42   builds, you know, that are kind of higher rated in general.
+01:39:46   Let's see.
+01:39:46   So avionics was the key driving one that was out at 90 days.
+01:39:50   What I will tell you is Blue Origin has moved incredibly aggressively.
+01:39:55   I absolutely, you know, talk with one of their vice presidents on a regular basis.
+01:39:59   He's been down there numerous times.
+01:40:01   They're investing in the actual company in order to accelerate that build.
+01:40:06   But across the board, we're also looking at how can NASA intervene,
+01:40:09   like one of the good examples is, you know, we're we're leveraging
+01:40:13   military aircraft to transport domes back.
+01:40:16   We are leveraging our personnel to help them get weld schedules fully done.
+01:40:21   So anywhere we can, we're injecting to just, you know,
+01:40:25   bring those timelines back.
+01:40:26   It's a daily it is a daily fight though, because if you encounter
+01:40:29   a slight change at a vendor, it's you're going there.
+01:40:32   You're figuring out what you can go do.
+01:40:34   I will tell you that again.
+01:40:35   I have seen the Blue Origin team,
+01:40:38   one of their leadership.
+01:40:39   I love how he starts every single meeting.
+01:40:41   He goes, you know, we are exactly 200 and X days to launch,
+01:40:45   and we're X number of days since we announced.
+01:40:48   And here's where we're at in terms of,
+01:40:49   you know, 90 days down, here's the five areas that need to be hit.
+01:40:53   And they just they keep a laser focus on it.
+01:40:56   And our teams are fully in sync with that.
+01:40:58   And if I may, Jeremy, to build upon this because I think it's just it's
+01:41:01   so important to emphasize for you to understand how your NASA is operating
+01:41:06   right now, not just for solving, you know, the some of the supply chain challenges
+01:41:10   within Artemis three, but as a as a space agency.
+01:41:14   I'm going to talk about this mission room concept.
+01:41:15   And it's somewhat unfair because we only labeled it as such last week.
+01:41:18   But this is how we've been operating for most of the year.
+01:41:22   Right now.
+01:41:23   When there is a when there is a problem that that is appearing first.
+01:41:26   We've embed a lot of our workforce across supply
+01:41:28   chain, just have visibility into where the issues are.
+01:41:32   You know, second, we so this is just how do you know there is something
+01:41:35   that's wrong?
+01:41:36   We've made every one of our primes in any of the critical subs, provide
+01:41:39   daily updates as to what's on schedule and what's not on schedule.
+01:41:43   And when something is broken, then we deploy resources to do so.
+01:41:46   Thanks to a lot of the the in sourcing effort that we've done.
+01:41:48   Now, when we need to send people from Glenn or we need to send people
+01:41:52   from Marshall, for example, on center five, we needed resistance welders.
+01:41:55   We can take people that now are civil servants at Marshall
+01:41:59   and send them over somewhere without going through a contracting process
+01:42:02   between two vendors to be able to deploy those resources.
+01:42:05   For sure.
+01:42:06   Within the Blue Origin test lander, there was
+01:42:09   there was a massive dome that needed to be transported from across the country.
+01:42:13   That was 23 days or so, approximately broken.
+01:42:16   His schedule C-17 help solve that.
+01:42:18   Our mission room gets on the phone with our
+01:42:20   our various interagency partners and see we need transport to do this.
+01:42:23   There's deep pass rating issues that have always existed.
+01:42:27   That's why during the Apollo
+01:42:28   era, Apollo had a rating on that to ensure some priority.
+01:42:31   Well, we work the phones
+01:42:33   and those type of things now to be able to to solve issues and bring it back.
+01:42:37   Copy V tanks.
+01:42:38   This also is applicable to the spacesuits in development.
+01:42:41   There were certain tanks there that were, you know, very, very broken.
+01:42:44   The schedule that we can advocate
+01:42:46   for higher pass ratings and pull it to the front of the line.
+01:42:48   That's happening every day right now.
+01:42:53   Next question will come from over the phone from Jackie
+01:42:55   Waddles with CNN.
+01:42:59   Hi, folks.
+01:43:00   Thanks so much for doing this. Questions.
+01:43:02   I think for Jeremy,
+01:43:03   are there additional funds being deployed for the Stretch Center?
+01:43:08   And I'd love to hear kind of some more specifics on the specs there
+01:43:11   and how it might compare to, for example, the exploration upper stage,
+01:43:16   which I know is no longer being pursued.
+01:43:19   And then I also wanted to quickly ask about the European service module
+01:43:22   and those helium pressurization valves and what the final status is on that.
+01:43:27   Thanks so much.
+01:43:28   Yeah. Great questions Jackie. Thank you.
+01:43:31   Let's see all address the healing and pressurization on the ESM first.
+01:43:35   So that was what that was.
+01:43:37   I'm assuming what you're talking about is two.
+01:43:39   We had one over in flight anomalies
+01:43:41   with the PCA, which is what we call the pressure control assembly.
+01:43:45   Ultimately the team has gone back.
+01:43:47   They've recreated the data.
+01:43:49   They believe they understood what caused the leak.
+01:43:51   And we've actually already updated
+01:43:53   the flight software and hit us, as is rationale for Artemis three.
+01:43:57   In parallel, we are designing replacement valves
+01:44:01   that will come online a little bit further,
+01:44:03   but we we really have a good understanding of that.
+01:44:06   The team really knocked that out and addressed it aggressively.
+01:44:09   So feel pretty good about the situation we're in for Artemis three.
+01:44:13   Do you have anything you want to add on that okay.
+01:44:16   And then for the Stretch Centaur we're going to go with 180,000.
+01:44:19   Kind of we call it the 180 K tank.
+01:44:23   It is about 50% more propellant than what is in the standard Centaur.
+01:44:27   What I will tell you.
+01:44:28   So you asked about adding funds.
+01:44:30   So ultimately we are staying
+01:44:32   underneath the overall funding curve that was projected for us.
+01:44:36   So this is over overall a cost savings relative to us.
+01:44:41   And we believe we can deliver more units,
+01:44:45   that are actually more capable relative than the US.
+01:44:48   So one of the things we're doing is we're adding
+01:44:50   we're changing the material that's going to allow us to again,
+01:44:53   do later burns into flight, keep us going a little bit later into TLI.
+01:44:59   And it's just kind of a different sort of model than what we're doing.
+01:45:01   So overall, it's going to be a cost savings.
+01:45:04   Performance is going to allow us, with the SLS
+01:45:08   to get about 43, between 41 to 43 metric tons to TLI,
+01:45:12   which is really impressive capability across the board.
+01:45:17   Next question will come from over the phone
+01:45:19   from Peter Jamison with the Washington Post.
+01:45:24   Thank you.
+01:45:24   My question is for whoever would like to answer it.
+01:45:27   I'm just curious with the saute suit,
+01:45:31   can you provide any details about
+01:45:32   whether there have been adjustments to the contract axiom is working under?
+01:45:37   If this is going to be a new task order within the existing
+01:45:42   next generation spacesuit contract?
+01:45:45   If so, how much is the saute suit on its own worth,
+01:45:50   and is it going to be developed under a spacesuit as a service contract
+01:45:55   or, you know, format where the suits are essentially leased back
+01:46:00   from axiom by NASA or as the you know, the original intention was for the next
+01:46:05   generation spacesuit, or is it going to be a different framework?
+01:46:09   Thank you.
+01:46:12   Okay, so,
+01:46:14   the saute suit we are actually going to do.
+01:46:17   So if I just kind of step back. Right.
+01:46:19   The service contract for a suit where NASA is
+01:46:22   the only user of it really didn't make a lot of sense.
+01:46:27   And we were seeing that in some of the development curves, some of,
+01:46:31   again, how we were negotiating requirements, things along those lines.
+01:46:36   And in terms of how it was,
+01:46:37   just how long it was taking honestly in certain instances.
+01:46:41   So so we worked really closely with axiom.
+01:46:43   They have been absolutely phenomenal partners with us.
+01:46:46   And, and we both kind of collectively came to a different sort of concept,
+01:46:50   which again, is this blended team with how we're moving forward.
+01:46:53   Saute suits going to be done
+01:46:55   under the same service contract, but it's going to be a task order
+01:46:58   that is going to allow us to fund them differently going through this design
+01:47:02   and development curve.
+01:47:03   And then ultimately we intend to move probably not towards a service contract,
+01:47:06   but towards firm fixed price for delivery of subsequent suit units.
+01:47:11   We're still negotiating final price lines, so I don't want to put it out there
+01:47:15   quite yet.
+01:47:16   But but really, I've been I've been amazed with how quickly
+01:47:19   the team has, has pivoted.
+01:47:21   So right now we're under kind of a bridge contract
+01:47:24   where we're, we're paying, you know, kind of a cost reimbursable sort of peace.
+01:47:29   And eventually we're going to move to incentive performance based.
+01:47:33   Next question will come from in the room.
+01:47:35   Go all the way in the back behind the camera.
+01:47:40   With the.
+01:47:43   Back.
+01:47:46   Far back behind the camera.
+01:47:49   So two quick things.
+01:47:53   These visuals are always so great
+01:47:55   for getting the wider generations really inspired.
+01:47:59   And sometimes, like during the shuttle times,
+01:48:02   we would have like live views from in the V, A, B, and I just want to say
+01:48:06   if we could get live views in the VA, be seeing SLS
+01:48:09   as it's being put together, I think that could really help build
+01:48:12   a wider interest in the day to day work, not just the launches.
+01:48:18   On top of that, with Centaur being introduced,
+01:48:23   does that add any sort of redundancy to the final excess?
+01:48:29   Like, will they both be kept around for a period,
+01:48:32   or will we sort of see a movement to Centaur and only Centaur
+01:48:37   and then like the final ISPs not being used,
+01:48:41   I take that one.
+01:48:42   Yeah. So it's actually it's a great question.
+01:48:45   Right.
+01:48:45   So, so where we're headed right now is again, really trying to preserve
+01:48:49   that flexibility and optionality, depending on how
+01:48:52   the lander's mature over the next year or so.
+01:48:55   At some point, probably around next summer,
+01:48:57   probably right around the time of Artemis three,
+01:48:59   we're going to need to decide, are we going to go fly the ISPs mission?
+01:49:02   Are we going to go fly with the stretch center?
+01:49:05   And so really the driver for that is after we fly Artemis three, we're going
+01:49:10   to need to create whatever the MLL or the mobile launcher modifications are.
+01:49:14   That would either be for the for the stretch center.
+01:49:17   We don't have any modifications.
+01:49:19   If we're going to fly the ISPs, we could conduct the space mission with the ISPs.
+01:49:23   It's really more about
+01:49:26   again, you know, depending on what's ready,
+01:49:28   what's not, it'll be that down select time next summer time frame.
+01:49:33   And I fully agree with you.
+01:49:35   We will look into
+01:49:36   how we can make available more live streams as hardware is coming together.
+01:49:40   Because I, I do think it's very inspirational for
+01:49:43   those that are interested on the sidelines and,
+01:49:47   even I would say to just to continue on this optionality front,
+01:49:50   I don't know if it's mentioned the designs for what those mobile launcher
+01:49:53   modifications will be, the hardware that's going to be required for.
+01:49:56   We're going to procure that
+01:49:57   before the end of the year and do these things in parallel.
+01:50:00   So when Artemis three is ready, we can make the choice of whether or not
+01:50:02   we'll we'll retain the structure as, as is for ML one,
+01:50:07   or begin the modifications with the hardware on the sidelines.
+01:50:11   Next question in the room.
+01:50:12   Front row in the Grand.
+01:50:16   Thanks, Richard.
+01:50:17   Tribute to Sentinel.
+01:50:18   As far as eggs material goes,
+01:50:21   this test of the s, is there any concern that they aren't going to act?
+01:50:25   I mean, it sounds like this is ahead of the path,
+01:50:28   but what concerns do you have here at Kennedy
+01:50:31   to make that,
+01:50:33   39 be ready for launch?
+01:50:35   Thanks.
+01:50:37   So I will.
+01:50:39   Now, I'm probably biased because I worked with the eggs team for a long time,
+01:50:42   but they have done an absolutely phenomenal job getting ready for this.
+01:50:44   So in terms of the launch pad readiness for the short stack tanking
+01:50:48   test, we're in very good shape.
+01:50:50   I believe we're going to do a couple of different things when we roll out for
+01:50:53   for that test, we're going to fine tune the emergency egress system.
+01:50:57   They're going to get some some different demonstrations and such done.
+01:51:00   But I do think that the D testing is really going
+01:51:04   to be the biggest bang for the buck.
+01:51:05   So this this quick disconnect has been fully redesigned.
+01:51:09   It's actually already installed on the vehicle, which is just awesome to me.
+01:51:14   But in parallel we built another set because we were building it
+01:51:17   and we could do that.
+01:51:18   And so that's actually installed out at Stennis Space Center now.
+01:51:21   And it's going to go through hydrogen flow testing over the next
+01:51:24   probably a couple of months.
+01:51:25   And so we're going to really understand all of all of the characteristics of this
+01:51:29   D at a high flow rate and pressure before we go operate on the vehicle.
+01:51:35   That being said we have done low flow test.
+01:51:38   You know, cryogenic type test.
+01:51:39   And performance is just phenomenal.
+01:51:41   Almost no leakage, which is really good. So
+01:51:45   anyway, we've leaned forward, we've already installed,
+01:51:48   but we got kind of multiple paths to bite on risk.
+01:51:50   And again, this is what some of building this in house lets us do.
+01:51:53   Right?
+01:51:54   We we've been hardware poor in so many instances.
+01:51:56   And so having more hardware allows us to set up at multiple locations,
+01:52:00   get more test data and increase our confidence.
+01:52:04   Next question from the room.
+01:52:06   Come in the second row in the blue.
+01:52:12   Yes. Bert Dict, AD Astra magazine, National Space Society.
+01:52:16   Question for Jeremy.
+01:52:18   Obviously, the launching of three amazing rockets in a short
+01:52:22   period of time is going to be a challenge, but also very exciting.
+01:52:26   What preparations are you have you started to get the launch pads
+01:52:30   ready, get the people ready, the infrastructure space launch Delta 45.
+01:52:34   Yeah.
+01:52:35   So I will say as a rocket nerd, it's going to be pretty awesome, right?
+01:52:40   We have assigned someone essentially who we're kind
+01:52:43   of considering a manager over what like the multi launch campaign.
+01:52:47   And so our teams have already laid out the specific timelines,
+01:52:51   understanding how much nitrogen and the pipeline needs to be available.
+01:52:55   What is the spacing between those launches looking at again,
+01:52:59   how many tankers need to be brought on for liquid oxygen and liquid hydrogen.
+01:53:02   And so they really have already done a phenomenal job, both probabilistically,
+01:53:08   you know, assessing what
+01:53:09   the capabilities and infrastructure are and then what they need to be.
+01:53:13   Space is going to be largely kind of autonomous, right?
+01:53:17   They they're going to have their own capabilities.
+01:53:19   They're going to be kind of off pipeline in a lot of instances.
+01:53:22   The integration between blue and SLS
+01:53:25   is really well understood at this point.
+01:53:28   And so what you'll see is, you know, we're going to roll out SLS early.
+01:53:32   We're going to conduct the wet dress rehearsal.
+01:53:34   Then kind of the infrastructure will be turned over to allow blue to launch,
+01:53:37   and then you'll have a couple of days and then allow SLS to launch.
+01:53:40   And the team has already modeled all of that gotten into really good shape.
+01:53:45   When you talk about the what are we doing to prepare the pads?
+01:53:48   You know, a lot of this is on both Blue Origin and Space.
+01:53:52   But if you if you drive around, I mean, you can see it just when you step outside
+01:53:55   the building here, you have literal armies
+01:53:58   that are just constructing a way and you're seeing massive progress.
+01:54:03   And I think they're getting really close to being ready.
+01:54:06   And so you will have multiple launches of Starship before we go
+01:54:10   conduct Artemis three, and you will have multiple launches of the Blue Origin
+01:54:14   New Glenn vehicle from the rebuilt pad before we go launch Artemis three.
+01:54:18   And so that's going to give us a lot of confidence as well.
+01:54:21   Next question will come from over the phones
+01:54:23   from Irene Klotz with Aviation Weekly.
+01:54:27   Hi. Thanks very much.
+01:54:29   Are you all still holding the option to launch the Blue Origin lander
+01:54:34   for Artemis three on a different vehicle, in case there is issues with New Glenn?
+01:54:39   Thanks.
+01:54:42   Let's see.
+01:54:43   So at this point in time. No, we are not.
+01:54:46   I think the the commentary at the time of the the pad anomaly is that
+01:54:49   it was very important to decouple the lander from the vehicle,
+01:54:54   meaning there's going to be a lot of attention
+01:54:55   that needs to go to the launch pad to the anomaly investigation,
+01:54:59   but that doesn't slow down the lander itself.
+01:55:02   And now, in that in that vein, if the lander was ready
+01:55:06   and for whatever reason, Blue Origin wasn't
+01:55:08   making the pace of progress
+01:55:09   that they are clearly demonstrating right now, well,
+01:55:11   then you'd have to give consideration to that.
+01:55:13   But as I mentioned before, as Jared mentioned prior to that,
+01:55:16   they are exceeding everyone's expectations.
+01:55:18   They are so far
+01:55:19   proving a lot of people wrong in terms of how fast they are recovering their pad.
+01:55:23   It's rather impressive.
+01:55:26   Next question will come from over the phones
+01:55:27   from Ken Chang with the New York Times.
+01:55:31   Hi. Thank you.
+01:55:33   I just want to ask at this point, how confident are you
+01:55:36   that you'll get this for launched in 2028?
+01:55:41   Would you put money on it?
+01:55:44   I look at the schedule in 2027, 28 looks very much like a green light schedule.
+01:55:48   You have a year or less between the uncrewed
+01:55:51   demo and Artemis four.
+01:55:54   And you know, something not complex is never perfect.
+01:55:57   On the first try, it doesn't seem like you have a lot of leeway.
+01:56:01   Thank you.
+01:56:02   Well, we are putting taxpayer money on it, but we are doing so.
+01:56:05   It's the most efficient, responsible way we possibly,
+01:56:09   we possibly can in that regard.
+01:56:11   I think it's meant to be a confidence update.
+01:56:12   I don't think you heard from anyone that said, it's all,
+01:56:14   you know, easy road downhill from here.
+01:56:18   It was throughout my remarks
+01:56:19   of what a monumental effort is ahead.
+01:56:23   I think I think Ahmed said it really well.
+01:56:25   Is Artemis two.
+01:56:26   It's splashdown.
+01:56:27   The extremely hard work is ahead from there, right?
+01:56:29   I mean, that's we are we are very eyes wide open to what needs to be done.
+01:56:33   And what needs to be done is to get ready to launch Artemis three.
+01:56:36   And in parallel, we need to launch a lot of moon based missions.
+01:56:39   They are linked, as you should have heard from the presentations today,
+01:56:42   those mark ones a lot of commonality with the Blue Origin lander we need.
+01:56:47   We need more assets in cislunar space.
+01:56:49   We need more observation capabilities. We need to understand the environment.
+01:56:52   We intend to send our astronauts to its very demanding environment.
+01:56:56   We will get that from those moon based landings,
+01:56:58   and we will learn an awful lot from Artemis three.
+01:57:00   And every step along the way, what we take
+01:57:02   and we learn, we will roll in to the next mission.
+01:57:04   That is the right way to do something really, really hard ahead.
+01:57:08   So you should.
+01:57:09   I would hope a lot of people would get a takeaway from this.
+01:57:11   Like this is this is an achievement path we are on right now.
+01:57:14   Like this makes sense.
+01:57:15   It's been thought about long before this year, as Amit was alluding to.
+01:57:19   But we now have, you know,
+01:57:20   we have the mandate and we have the resources,
+01:57:23   the support from our stakeholders to be able to execute this.
+01:57:25   We intend to do.
+01:57:27   Next question will come from in the room, front row in the white.
+01:57:33   Hi, Ken Kramer, SpaceX up close.
+01:57:35   Thanks for doing all this.
+01:57:37   My question is about the test.
+01:57:39   Landers, can you talk maybe, Jeremy, a little bit more detail
+01:57:44   about what is the status of those test landers now, what has been built?
+01:57:49   What do you still need to build?
+01:57:51   When do you accept?
+01:57:52   When do you expect them to be done and delivered to NASA?
+01:57:56   And when and when they are done?
+01:57:58   What kind of acceptance testing and how long will that be for NASA
+01:58:02   before you say they're ready for Artemis three?
+01:58:07   Thanks for the question, Ken.
+01:58:09   Let's see. So we'll start with Blue Origin.
+01:58:11   So what you saw in some of the images there, right.
+01:58:14   The lunar crew module, the the domes have been fabricated.
+01:58:18   They're in final machining.
+01:58:19   They start showing up at our launch site here.
+01:58:21   So if you haven't had a chance,
+01:58:24   blue origin has lunar plant one just down the road.
+01:58:26   They are tooled up.
+01:58:27   They are ready.
+01:58:29   But a lot of these parts again
+01:58:30   were on not even necessarily fully designed six months ago.
+01:58:34   So they've bought the steel, they've gotten them fabricated.
+01:58:38   Then they're going to come together
+01:58:40   starting in the next couple of months at Lunar Plant one.
+01:58:42   They're going to start welding the lunar crew module.
+01:58:45   And they already have a number of the tanks, infrastructure, things like that.
+01:58:49   And then it's kind of building up the full assembly.
+01:58:51   There's a lot of common components towards,
+01:58:54   Mach one.
+01:58:55   The you know, there are a number of risks that are kind of again,
+01:59:00   we are tracking closely and then really trying to embed expertise.
+01:59:03   So that's going to be so the ecosystem right now is being done
+01:59:07   I believe out of Kent Washington that's in final testing qualification.
+01:59:11   You have your CS system that's in testing right now.
+01:59:14   And so as you what we're doing is we're actually building
+01:59:16   flight units in parallel with those qualification testing.
+01:59:19   And then that's all coming to the
+01:59:21   to the launch site for fabrication and integration.
+01:59:24   What you're going to see is again, most all of those parts start
+01:59:28   showing up over the next couple of months.
+01:59:29   And it's just going to be a hard pressed to integrate all of them.
+01:59:33   And then again, we're actually doing a full test like you fly
+01:59:36   sort of strategy as we go through this, really understanding any deviations.
+01:59:40   But you're going to
+01:59:41   you're going to go through pressure test, acceptance tests, software test.
+01:59:45   We have simulators that are showing up from both providers
+01:59:49   that we're then testing against and then training our crews with.
+01:59:52   Right.
+01:59:52   So there is going to be an extensive amount of testing before we go
+01:59:56   meet these vehicles on orbit to make sure that we understand how they operate
+01:59:59   and understand our software systems can talk to each other
+02:00:02   as well as train the crews appropriately.
+02:00:05   Space is a little bit more straightforward in the sense
+02:00:08   you're going to we're going to yank essentially an off the line starship.
+02:00:11   And you saw that production facility and and how they have some of those.
+02:00:15   Then it will be modified with the nose cone added.
+02:00:19   And so for them, it's really going to be a story of getting to the performance
+02:00:24   that we're looking for, getting the Kennedy Space Center launch site up.
+02:00:29   But the nose cone is fully designed and it's starting to move towards fabrication.
+02:00:34   Do not expect that to be a long lead item.
+02:00:36   And again, for them we're delivering we're delivering emulators for software.
+02:00:42   We're ensuring everything kind of works.
+02:00:44   And then going through the same sort of training mechanisms,
+02:00:46   things like that, not taking any shortcuts in that change.
+02:00:50   Next question comes from.
+02:00:53   How long on hold on.
+02:00:58   Analyze it before you say it's ready for audience three yeah. No.
+02:01:01   So we're we're absolutely embedded throughout.
+02:01:04   Yeah. Throughout the entire process.
+02:01:06   So like for example, even on this last Starship plate, right.
+02:01:08   We're doing full assessments, we're following along.
+02:01:11   And then we're also ensuring that we meet design and construction
+02:01:14   standards throughout.
+02:01:15   And so we have people that are certifying that as we go through.
+02:01:18   So I would say it is in parallel.
+02:01:22   And that's why we have people embedded throughout.
+02:01:25   And then we go through our flight readiness review process, which is again,
+02:01:29   that will be leading right up to to launch.
+02:01:33   Thank you. Yes, sir.
+02:01:35   Got time for one more question?
+02:01:37   It will be from in the room, in the black. In the middle.
+02:01:44   Thank you so much.
+02:01:47   Two quick questions for Jeremy regarding the sorry suits.
+02:01:52   You do you still have the objective of trying one of two
+02:01:56   during the three mission, and then maybe I got it wrong.
+02:02:00   Maybe you can clarify.
+02:02:03   Do they last, like, a a more than two hours on the surface of the moon?
+02:02:06   And if that's the case, the idea of Army four is to have several
+02:02:10   discussions out of the of the lander, or it's just one is going to be one. Eva.
+02:02:15   Thank you. So great questions.
+02:02:18   Artemis three. You know what?
+02:02:21   We do not intend to test the full
+02:02:23   sortie suit with life support system on Artemis three.
+02:02:26   There's a couple of reasons for that.
+02:02:28   You know,
+02:02:29   some of it's the build time, but also, we would need to leave it with the lander.
+02:02:33   And so then you would be building
+02:02:34   you would be essentially burning up in the atmosphere after the mission,
+02:02:37   a very valuable asset that we're trying to build up.
+02:02:41   What we are looking at is how can we get some of the similar test
+02:02:44   objectives on Artemis three, which would be the donned off of the suit?
+02:02:48   How, you know, how can they do it essentially by themselves?
+02:02:52   Do you need crew assistance?
+02:02:53   Some of those things within the lunar crew module, parameters.
+02:02:57   So those are some of the things that we're still talking about,
+02:02:59   as well as what sort of flight instrumentation is on the lunar module
+02:03:03   to understand what loads would be imparted on the suit during during launch.
+02:03:07   So we're going to get some really valuable data.
+02:03:10   We're just still working through some of the specifics
+02:03:12   within the design of the build time frames.
+02:03:14   You asked about the Eva duration.
+02:03:17   So right now we intend for
+02:03:20   two EVAs
+02:03:22   of two hours on the surface, minimum duration.
+02:03:27   So it would be multiple EVAs.
+02:03:30   Yes, sir.
+02:03:33   That's all the time that we have for today.
+02:03:35   Thank you to all of our participants.
+02:03:36   For everyone who joined us in the room
+02:03:38   and everyone joining us over the phone, and to everyone tuning in online
+02:03:41   across the country and the world, America is going back to the moon this time.
+02:03:45   We're building to stay, and we hope you'll continue
+02:03:47   to follow along on this historic journey. Thank you.
