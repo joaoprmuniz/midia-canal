@@ -1,0 +1,54 @@
+name: obter-video
+on:
+  push:
+    branches: [main]
+    paths: ['jobs/*.json']
+permissions:
+  contents: write
+concurrency: obter-video
+jobs:
+  obter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg jq > /dev/null
+          pip install -q -U yt-dlp
+      - name: Executar jobs novos
+        run: |
+          set -u
+          for job in jobs/*.json; do
+            id=$(jq -r .id "$job"); out="saida/$id"
+            [ -f "$out/feito.txt" ] && continue
+            mkdir -p "$out"; log="$out/log.txt"; : > "$log"
+            echo "job $id $(date -u +%FT%TZ)" >> "$log"
+            # 1) arquivos diretos (mp4 publico): audio completo + trecho
+            for row in $(jq -c '.direto[]?' "$job"); do
+              url=$(echo "$row" | jq -r .url); ini=$(echo "$row" | jq -r .ini); fim=$(echo "$row" | jq -r .fim); nome=$(echo "$row" | jq -r .nome)
+              t0=$(date +%s)
+              ffmpeg -v error -y -ss "$ini" -to "$fim" -i "$url" -c copy "$out/$nome.mp4" >> "$log" 2>&1 && echo "OK trecho $nome $(stat -c%s "$out/$nome.mp4") bytes em $(( $(date +%s)-t0 ))s" >> "$log" || echo "FALHA trecho $nome" >> "$log"
+              if [ "$(echo "$row" | jq -r '.audio // false')" = "true" ]; then
+                t0=$(date +%s)
+                ffmpeg -v error -y -i "$url" -vn -ac 1 -ar 16000 -b:a 32k "$out/$nome-audio.mp3" >> "$log" 2>&1 && echo "OK audio $nome $(stat -c%s "$out/$nome-audio.mp3") bytes em $(( $(date +%s)-t0 ))s" >> "$log" || echo "FALHA audio $nome" >> "$log"
+              fi
+            done
+            # 2) sondagens (somente metadados, nada e baixado)
+            for url in $(jq -r '.sondar[]?' "$job"); do
+              echo "--- sondar $url" >> "$log"
+              timeout 120 yt-dlp --flat-playlist --playlist-end 3 --skip-download --print "%(id)s | %(title).70s | %(duration)s" "$url" >> "$log" 2>&1 || echo "erro/timeout" >> "$log"
+            done
+            for url in $(jq -r '.formatos[]?' "$job"); do
+              echo "--- formatos (sem baixar) $url" >> "$log"
+              timeout 120 yt-dlp --skip-download --print "%(title).70s | %(duration)s | %(format)s" "$url" >> "$log" 2>&1 || echo "erro/timeout" >> "$log"
+            done
+            date -u +%FT%TZ > "$out/feito.txt"
+          done
+      - name: Devolver resultado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add saida
+          git commit -q -m "Resultado do job de obtenção de vídeo" || exit 0
+          git push -q

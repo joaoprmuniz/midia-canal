@@ -1,0 +1,9 @@
+{
+  "id": "teste-01",
+  "nota": "Teste técnico: obter vídeo na nuvem do GitHub. NASA (domínio público, já autorizado pelo João); demais itens só leem metadados, sem baixar.",
+  "direto": [
+    {"nome": "nasa-menon-trecho", "url": "https://images-assets.nasa.gov/video/iss075m262671538_NASA_Astronaut_Discusses_Life_in_Space_with_New_Hampshire_Students_2609024/iss075m262671538_NASA_Astronaut_Discusses_Life_in_Space_with_New_Hampshire_Students_2609024~medium.mp4", "ini": "1073.6", "fim": "1131.0", "audio": true}
+  ],
+  "sondar": ["https://www.youtube.com/@JonVlogs/videos", "https://kick.com/jonvlogs/videos", "https://www.youtube.com/@magazineluiza/videos"],
+  "formatos": []
+}
