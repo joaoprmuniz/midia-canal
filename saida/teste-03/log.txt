@@ -1,0 +1,23 @@
+job teste-03 2026-11-29T14:29:07Z
+--- sondar https://kick.com/jonvlogs/videos
+WARNING: [kick:videos] The extractor is attempting impersonation, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+01a218dd-96e8-75d1-b1b3-e17189ddac2e | IRL - CHEGAMOS EM BALNEÁRIO !cutpro !points !loja !discord | 37920
+01a213ca-9fc0-75cb-9c8e-a3ed6608094a | IRL - SUPER LIVE COM RENATO GARCIA !cutpro !points !loja !discord | 17634
+01a20a26-1670-727f-9673-f2ea270961e3 | IRL - INDO PARA LONDRINA !cutpro !points !loja !discord | 17382
+01a2005e-cab0-7496-ab35-0fea5622eb87 | IRL - SHOW DO TRAVIS NO FESTIVAL DO GTA 6 !cutpro !points !loja !disco | 29667
+01a1fade-a268-7848-ae03-c77c97f411bd | JASON VLOGS EM AÇÃO - TERCEIRO DIA DE GTA 6 !cutpro !points !loja !dis | 57699
+01a1fad6-3240-7630-a1c1-768ec3fc869f | JASON VLOGS EM AÇÃO - TERCEIRO DIA DE GTA 6!cutpro !points !loja !disc | 520
+01a1f450-2ae8-79d5-ab59-dd5a1ab022eb | EU SOU O JASON VLOGS? SEGUNDO DIA DE GTA 6 !cutpro !points !loja !disc | 71201
+01a1f01d-c020-709b-aeb1-31e8a6a06efc | ESTREANDO GTA 6 DIRETAMENTE DE MIAMI !cutpro !points !loja !discord !c | 45123
+01a1ead3-5990-730b-81b9-681561201629 | IRL - DIA DE ESPORTS AWARDS EM MIAMI !cutpro !points !loja !discord | 29721
+01a1e593-95a8-72f3-943a-8f1399e89577 | DIA DE KINGS LEAGUE - CAPIM X G3X !cutpro !points !loja !discord | 28027
+01a1db23-e0a0-773a-8ce4-ce92519bc21e | ACOMPANHANDO O EVENTO STREAM FIGHTERS 5 !cutpro !points !loja !discord | 29418
+01a1d73f-8250-797e-b489-a1fa0993a982 | IRL - PARTIU BOGOTÁ | !cutpro !points !loja !discord | 11700
+01a1c618-e638-7895-8274-f7442d9fe04d | IRL - 100 MIL REAIS EM PREMIOS NA MAGALU | !cutpro !points !loja !disc | 25953
+01a1c615-cd40-7c48-a2f9-1fe8414dd30f | IRL - 100 MIL REAIS EM PREMIOS NA MAGALU | !cutpro !points !loja !disc | 53
+01a1c192-c5c0-758c-b9c1-f9c5f1c1b60e | CAPIM X FLUXO - RODADA 4 KINGS CUP BRAZIL | !cutpro !points !loja !dis | 26861
+01a1b71a-98c0-78a9-90a0-10f38efe88ad | IRL - LIVE SOLIDÁRIA EM PROL DO TELETON | !cutpro !points !loja !disco | 28913
+01a1b0df-e690-72d8-b41c-3e7f24753ad4 | IRL - ACOMPANHANDO O TREINO DA FORMULA 1 | !cutpro !points !loja !disc | 14945
+01a1acb2-c358-7b56-bd76-a54f502ab9a4 | IRL - ASSISTINDO O JOGO DO DEUGREEN| !cutpro !points !loja !discord !t | 41458
+01a1a6c4-9ed0-779b-8be6-c15a50638657 | IRL - FESTA DE 30 ANOS DO GELIO | !cutpro !points !loja !discord !torc | 55282
+01a1a1c4-9b38-7e5f-8df2-7054067b16f2 | IRL - PREPARATIVOS PARA O INTERNET RACING LEAGUE| !cutpro !points !loj | 32876
